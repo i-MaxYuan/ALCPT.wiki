@@ -1,0 +1,9 @@
+## alcpt_answersheet
+* id：答案卷的id
+* questions：此答案卷的所有問題
+* answers：該題目對應的答案
+* create_time：此答案卷產生時間
+* finish：測試者是否完成作答
+* score：成績
+* exam_id：考試的id
+* user_id：測試者的id
