@@ -4,7 +4,7 @@
 ## 主頁面
 * `/^$/`:主頁面
 
-## 系統管理員
+## 系統管理員功能
 ### 使用者管理
 * `/user`:使用者列表
 * `/user/create`:建立使用者
@@ -18,7 +18,7 @@
 * `/user/unit_list/(?P<squadron_name>[\w]+)/edit`:編輯中隊
 * `/user/unit_list/(?P<squadron_name>[\w]+)/delete`:刪除中隊
 
-## 考試管理員
+## 考試管理員功能
 ### 考試管理
 * `/exam`:考試列表
 * `/exam/create`:建立考試 
@@ -51,17 +51,17 @@
 * `/question/review/(?P<question_id>[0-9]+)/enable`:審核題目通過
 * `/question/review/(?P<question_id>[0-9]+)/unable`:審核題目未通過
 
-## 題庫操作員
+## 題庫操作員功能
 * `/question_operator`:顯示尚未審核題目
 * `/question_operator/create`:新增題目
 * `/question_operator/(?P<question_id>[0-9]+)/edit`:編輯題目
 * `/question_operator/(?P<question_id>[0-9]+)/delete`:刪除題目
 
-## 成績檢閱者
+## 成績檢閱者功能
 * `/score`:成績檢閱列表
 * `/score/(?P<exam_id>[0-9]+)$`:該次考試成績檢閱
 
-## 受測者
+## 受測者功能
 ### 檢閱成績
 * `/tester`:受測者成績頁面
 * `/practice/score`:受測者練習成績
