@@ -67,10 +67,11 @@
 * `/practice/score`:受測者練習成績
 * `/tester/pie`:受測者成績圓餅圖
 * `/tester/practice/score`:受測者檢閱成績頁面
-### 練習
+### 平時練習
 * `/tester/practice/integration`:受測者綜合練習頁面
 * `/tester/practice/(?P<practice_type>(listening|reading))`:受測者選擇練習閱讀或是聽力
 * `/tester/practice/(?P<practice_id>[0-9]+)/^take/(?P<question_index>[0-9]*)$`:受測者練習頁面
+* `` 標註問題
 ### 模擬鑑測
 * `/tester/simulation-exam`:受測者模擬鑑測列表
 * `/tester/simulation-exam/(?P<exam_id>[0-9]+)/take/(?P<question_index>[0-9]*)`:受測者進行模擬鑑測
