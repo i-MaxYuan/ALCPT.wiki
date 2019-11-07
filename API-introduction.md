@@ -57,6 +57,26 @@
 * `/question_operator/(?P<question_id>[0-9]+)/edit`：編輯題目
 * `/question_operator/(?P<question_id>[0-9]+)/delete`：刪除題目
 
+## NEW
+* `/question`: `GET` 題目列表 
+  * state: all/passed/rejected/pending/fault, 全部/通過審核/審核不通過/等待審核/被回報錯誤（僅限題目管理員）
+  * kind: listening/reading/grammar, 題目型態
+* `/question/create`: `GET` 顯示新增題目的頁面; `POST` 新增題目
+* `/question/(?P<question_id>[0-9]+)/review`: `POST` 審核題目，是否通過與原因放在 body 中
+```
+{
+  "pass": true
+}
+```
+```
+{
+  "pass": false,
+  "reason": "文法錯誤"
+}
+```
+* `/question/(?P<question_id>[0-9]+)/edit`: `GET` 顯示編輯題目的頁面; `POST` 編輯題目
+* `/question/(?P<question_id>[0-9]+)`: `DELETE` 刪除題目
+
 ## 成績檢閱者功能
 * `/score`：成績檢閱列表
 * `/score/(?P<exam_id>[0-9]+)$`：該次考試成績檢閱
