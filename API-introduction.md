@@ -5,12 +5,12 @@
 * `/^$/`:主頁面
 
 ## 系統管理員
-### 使用者列表
+### 使用者管理
 * `/user`:使用者列表
 * `/user/create`:建立使用者
 * `/user/(?P<serial_number>[a-zA-Z0-9]+)`:編輯使用者
 * `/user/(?P<serial_number>[a-zA-Z0-9]+)/delete`:刪除使用者
-### 單位列表
+### 單位管理
 * `/user/unit_list`:單位列表
 * `/user/unit_list/insert`:新增列表
 * `/user/unit_list/(?P<department_id>[0-9]+)/edit`:編輯單位
@@ -19,24 +19,24 @@
 * `/user/unit_list/(?P<squadron_name>[\w]+)/delete`:刪除中隊
 
 ## 考試管理員
-### 考試列表
+### 考試管理
 * `/exam`:考試列表
 * `/exam/create`:建立考試 
 * `/exam/create/(?P<exam_id>[0-9]+)/edit`:編輯考試 
 * `/exam/create/(?P<exam_id>[0-9]+)/delete`:刪除考試
-### 考卷列表
+### 考卷管理
 * `/exam/testpaper`:考卷列表
 * `/exam/testpaper/create`:新增考卷
 * `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/edit`:編輯考卷
 * `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/delete`:刪除考卷
 * `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/pick-question/(?P<question_type>[0-9]+)$`:考卷手動選題
 * `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/auto-pick-question/(?P<question_type>[0-9]+)$`:考卷自動選題
-### 受測者群組列表
+### 受測者群組管理
 * `/exam/group`:受測者群組列表
 * `/exam/group/create`:建立受測者群組
 * `/exam/group/(?P<group_name>[%\w\d]+)/edit`:編輯受測者群組
 * `/exam/group/(?P<group_name>[%\w\d]+)/delete`:刪除受測者群組
-### 考試公告 
+### 考試公告管理
 * `/exam/proclamation`:考試公告列表
 * `/exam/proclamation/create`:新增公告
 * `/exam/proclamation/(?P<proclamation_id>[0-9]+)/detail`:顯示公告
