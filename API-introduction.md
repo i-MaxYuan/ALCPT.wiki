@@ -44,7 +44,7 @@
 * `/exam/proclamation/(?P<proclamation_id>[0-9]+)/delete`:刪除公告
 
 
-### 題庫管理員
+## 題庫管理員功能
 * `/question`:顯示審核過的題目
 * `/question/create`:新增題目
 * `/question/review`:審核題目列表
