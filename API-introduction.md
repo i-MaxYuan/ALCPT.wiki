@@ -48,6 +48,7 @@
 * `/question`：顯示審核過的題目
 * `/question/create`：新增題目
 * `/question/review`：審核題目列表
+**顯示審核過的題目(/question)應該合併於此處**
 * `/question/review/(?P<question_id>[0-9]+)/enable`：審核題目通過
 * `/question/review/(?P<question_id>[0-9]+)/disable`：審核題目未通過
 
