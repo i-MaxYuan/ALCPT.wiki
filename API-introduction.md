@@ -49,7 +49,7 @@
 * `/question/create`:新增題目
 * `/question/review`:審核題目列表
 * `/question/review/(?P<question_id>[0-9]+)/enable`:審核題目通過
-* `/question/review/(?P<question_id>[0-9]+)/unable`:審核題目未通過
+* `/question/review/(?P<question_id>[0-9]+)/disable`:審核題目未通過
 
 ## 題庫操作員功能
 * `/question_operator`:顯示尚未審核題目
