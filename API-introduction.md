@@ -68,9 +68,9 @@
   * state: all/saved/passed/rejected/pending/fault/handled, 全部/暫存/通過審核/審核不通過/等待審核/被回報錯誤/已處理
       * 題庫管理員允許
           * 型態：所有題目型態
-          * 狀態：自己新增的題目（狀態為 **saved**）及其他所有狀態的題目
-      * 題庫管理員不可瀏覽其他人新增且狀態為 **saved** 的題目（不需要）
-      * 題庫操作員僅允許自己產生且瀏覽狀態為 **saved** 及 **rejected** 的題目
+          * 狀態：自己新增的題目（狀態為 saved）及其他所有狀態的題目
+      * 題庫管理員不可瀏覽其他人新增且狀態為 saved 的題目（不需要）
+      * 題庫操作員僅允許自己產生且瀏覽狀態為 saved 及 rejected 的題目
   * kind: listening/reading/grammar, 題目型態
   * filter: 全文關鍵字檢索
 
@@ -85,19 +85,19 @@
 * `/question/create`: `GET` 顯示新增題目的頁面; `POST` 新增題目內容，新增題目狀態均為 saved
    * 題目狀態為 **saved** 時，均須記錄操作者 id 及時間，其題目編號均為臨時性流水號
 
-* `/question/submit`：送出題目，題目狀態由 **saved** 改為 **pending**
-   * 送出 **pending** 題目時，均須記錄操作者 id 及時間，將題目移入題庫中，並賦予編號
+* `/question/submit`：送出題目，題目狀態由 saved 改為 pending
+   * 送出 pending 題目時，均須記錄操作者 id 及時間，將題目移入題庫中，並賦予編號
 
 * `/question/(?P<question_id>[0-9]+)/review`: `POST` 審核題目（題庫管理員）
    * 題目內容、狀態修改，均須記錄修改者 id 及時間
-   * 題目狀態為 **passed**，不可刪除，只能改為 **fault**
-   * 題目狀態為 **pending**，只可以變更為 **passed** 或 **rejected**
-      * 可直接改變狀態為 **passed** 或 **rejected**
-      * 編輯題目後，將狀態由 **pending** 改為 **passed**
-   * 題目狀態為 **rejected**，可以直接刪除
-   * 題目狀態為 **fault** 時，系統不可刪除，可編輯
-      * 選擇編輯：系統視編輯後的題目為新增題目，該題狀態直接設定為 **passed**，原題目不刪除，將其狀態改為 **handled**
-      * 選擇不編輯：管理員可主動改變題目狀態為 **handled**（放棄該題），或不改變狀態，仍為 **fault**（留待以後處理）
+   * 題目狀態為 passed，不可刪除，只能改為 fault
+   * 題目狀態為 pending，只可以變更為 passed 或 rejected
+      * 可直接改變狀態為 passed 或 rejected
+      * 編輯題目後，將狀態由 pending 改為 passed
+   * 題目狀態為 rejected，可以直接刪除
+   * 題目狀態為 fault 時，系統不可刪除，可編輯
+      * 選擇編輯：系統視編輯後的題目為新增題目，該題狀態直接設定為 passed，原題目不刪除，將其狀態改為 handled
+      * 選擇不編輯：管理員可主動改變題目狀態為 handled（放棄該題），或不改變狀態，仍為 fault（管理員欲留待以後處理）
    * 拒絕原因放在 reason 中
 ```
 {
@@ -111,10 +111,11 @@
 }
 ```
 * `/question/(?P<question_id>[0-9]+)/edit`: `GET` 顯示編輯題目的頁面; `POST` 編輯題目內容
-   * 題庫管理員只可編輯狀態為 **pending** 或是 **saved** 的題目
-   * 題庫操作員只可編輯狀態為 **saved** 或是 **rejected** 的題目
+   * 題庫管理員只可編輯狀態為 pending 或是 saved 的題目
+   * 題庫操作員只可編輯狀態為 saved 或是 rejected 的題目
+
 * `/question/(?P<question_id>[0-9]+)`: `DELETE` 刪除題目
-   * 管理員及操作員只可刪除狀態為 **saved** 及 **pending** 的題目
+   * 管理員及操作員只可刪除狀態為 saved 及 pending 的題目
    
 ***
 
