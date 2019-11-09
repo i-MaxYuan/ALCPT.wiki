@@ -4,6 +4,8 @@
 ## 主頁面
 * `/^$/`：主頁面
 
+***
+
 ## 系統管理員功能
 ### 使用者管理
 * `/user`：使用者列表
@@ -17,6 +19,8 @@
 * `/user/unit_list/(?P<department_id>[0-9]+)/delete`：刪除單位
 * `/user/unit_list/(?P<squadron_name>[\w]+)/edit`：編輯中隊
 * `/user/unit_list/(?P<squadron_name>[\w]+)/delete`：刪除中隊
+
+***
 
 ## 考試管理員功能
 ### 考試管理
@@ -44,25 +48,57 @@
 * `/exam/proclamation/(?P<proclamation_id>[0-9]+)/delete`：刪除公告
 
 
-## 題庫管理員功能
+***
+
+### 題庫管理員功能 (舊)
 * `/question`：顯示審核過的題目
 * `/question/create`：新增題目
 * `/question/review`：審核題目列表
 * `/question/review/(?P<question_id>[0-9]+)/enable`：審核題目通過
 * `/question/review/(?P<question_id>[0-9]+)/disable`：審核題目未通過
 
-## 題庫操作員功能
+### 題庫操作員功能 (舊)
 * `/question_operator`：顯示尚未審核題目
 * `/question_operator/create`：新增題目
 * `/question_operator/(?P<question_id>[0-9]+)/edit`：編輯題目
 * `/question_operator/(?P<question_id>[0-9]+)/delete`：刪除題目
 
-## NEW
-* `/question`: `GET` 題目列表 
-  * state: all/passed/rejected/pending/fault, 全部/通過審核/審核不通過/等待審核/被回報錯誤（僅限題目管理員）
+## 題庫系統 (新) - 使用角色：題庫管理員及題庫操作員
+* `/question`: `GET` 所有題目列表
+  * state: all/saved/passed/rejected/pending/fault/handled, 全部/暫存/通過審核/審核不通過/等待審核/被回報錯誤/已處理
+      * 題庫管理員允許
+          * 型態：所有題目型態
+          * 狀態：自己新增的題目（狀態為 **saved**）及其他所有狀態的題目
+      * 題庫管理員不可瀏覽其他人新增且狀態為 **saved** 的題目（不需要）
+      * 題庫操作員僅允許自己產生且瀏覽狀態為 **saved** 及 **rejected** 的題目
   * kind: listening/reading/grammar, 題目型態
-* `/question/create`: `GET` 顯示新增題目的頁面; `POST` 新增題目
-* `/question/(?P<question_id>[0-9]+)/review`: `POST` 審核題目，是否通過與原因放在 body 中
+  * filter: 全文關鍵字檢索
+
+  * 顯示欄位：
+     * 題目編號 id
+     * 題目狀態 state
+     * 題目型態 kind
+     * 題目內容 content
+     * 建立人員編號 id
+     * 建立時間 time
+
+* `/question/create`: `GET` 顯示新增題目的頁面; `POST` 新增題目內容，新增題目狀態均為 saved
+   * 題目狀態為 **saved** 時，均須記錄操作者 id 及時間，其題目編號均為臨時性流水號
+
+* `/question/submit`：送出題目，題目狀態由 **saved** 改為 **pending**
+   * 送出 **pending** 題目時，均須記錄操作者 id 及時間，將題目移入題庫中，並賦予編號
+
+* `/question/(?P<question_id>[0-9]+)/review`: `POST` 審核題目（題庫管理員）
+   * 題目內容、狀態修改，均須記錄修改者 id 及時間
+   * 題目狀態為 **passed**，不可刪除，只能改為 **fault**
+   * 題目狀態為 **pending**，只可以變更為 **passed** 或 **rejected**
+      * 可直接改變狀態為 **passed** 或 **rejected**
+      * 編輯題目後，將狀態由 **pending** 改為 **passed**
+   * 題目狀態為 **rejected**，可以直接刪除
+   * 題目狀態為 **fault** 時，系統不可刪除，可編輯
+      * 選擇編輯：系統視編輯後的題目為新增題目，該題狀態直接設定為 **passed**，原題目不刪除，將其狀態改為 **handled**
+      * 選擇不編輯：管理員可主動改變題目狀態為 **handled**（放棄該題），或不改變狀態，仍為 **fault**（留待以後處理）
+   * 拒絕原因放在 reason 中
 ```
 {
   "pass": true
@@ -74,12 +110,19 @@
   "reason": "文法錯誤"
 }
 ```
-* `/question/(?P<question_id>[0-9]+)/edit`: `GET` 顯示編輯題目的頁面; `POST` 編輯題目
+* `/question/(?P<question_id>[0-9]+)/edit`: `GET` 顯示編輯題目的頁面; `POST` 編輯題目內容
+   * 題庫管理員只可編輯狀態為 **pending** 或是 **saved** 的題目
+   * 題庫操作員只可編輯狀態為 **saved** 或是 **rejected** 的題目
 * `/question/(?P<question_id>[0-9]+)`: `DELETE` 刪除題目
+   * 管理員及操作員只可刪除狀態為 **saved** 及 **pending** 的題目
+   
+***
 
 ## 成績檢閱者功能
 * `/score`：成績檢閱列表
 * `/score/(?P<exam_id>[0-9]+)$`：該次考試成績檢閱
+
+***
 
 ## 受測者功能
 ### 檢閱成績
