@@ -83,7 +83,7 @@
      * 建立時間 time
 
 * `/question/create`: `GET` 顯示新增題目的頁面; `POST` 新增題目內容，新增題目狀態均為 saved
-   * 題目狀態為 **saved** 時，均須記錄操作者 id 及時間，其題目編號均為臨時性流水號
+   * 題目狀態為 saved 時，均須記錄操作者 id 及時間，其題目編號均為臨時性流水號
 
 * `/question/submit`：送出題目，題目狀態由 saved 改為 pending
    * 送出 pending 題目時，均須記錄操作者 id 及時間，將題目移入題庫中，並賦予編號
