@@ -65,7 +65,7 @@
 
 ## 題庫系統 (新) - 使用角色：題庫管理員及題庫操作員
 * `/question`: `GET` 所有題目列表
-  * state: all/saved/passed/rejected/pending/fault/handled, 全部/暫存/通過審核/審核不通過/等待審核/被回報錯誤/已處理
+  * filtered by: all/saved/passed/rejected/pending/fault/handled, 全部/暫存/審核通過/審核不通過/等待審核/被回報錯誤/已處理
       * 題庫管理員允許
           * 型態：所有題目型態
           * 狀態：自己新增的題目（狀態為 saved）及其他所有狀態的題目
