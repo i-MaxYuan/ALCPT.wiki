@@ -72,7 +72,7 @@
       * 題庫管理員不可瀏覽其他人新增且狀態為 saved 的題目（不需要）
       * 題庫操作員僅允許自己產生且瀏覽狀態為 saved 及 rejected 的題目
   * kind: listening/reading/grammar, 題目型態
-  * filter: 全文關鍵字檢索
+  * search: 全文關鍵字檢索
 
   * 顯示欄位：
      * 題目編號 id
