@@ -92,8 +92,8 @@
    * 題目內容、狀態修改，均須記錄修改者 id 及時間
    * 題目狀態為 passed，不可刪除，只能改為 fault
    * 題目狀態為 pending，只可以變更為 passed 或 rejected
-      * 可直接改變狀態為 passed 或 rejected
-      * 編輯題目後，將狀態由 pending 改為 passed
+      * 可直接改變狀態為 passed 或 rejected （退回）
+      * 可直接編輯題目，將狀態由 pending 改為 passed （不退回）
    * 題目狀態為 rejected，可以直接刪除
    * 題目狀態為 fault 時，系統不可刪除，可編輯
       * 選擇編輯：系統視編輯後的題目為新增題目，該題狀態直接設定為 passed，原題目不刪除，將其狀態改為 handled
