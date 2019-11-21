@@ -1,8 +1,8 @@
-* `/login`：登入
-* `/logout`：登出
+* `/login`：登入 `system_login`
+* `/logout`：登出 `system_logout`
 
 ## 主頁面
-* `/^$/`：主頁面
+* `/^$/`：主頁面 `system_index`
 
 ***
 
