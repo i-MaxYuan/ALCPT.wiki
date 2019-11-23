@@ -1,8 +1,8 @@
-* `/login`：登入 `system_login`
-* `/logout`：登出 `system_logout`
+* `/login`：登入 `system_login` 改為 `login`
+* `/logout`：登出 `system_logout` 改為 `logout`
 
 ## 主頁面
-* `/^$/`：主頁面 `system_index`
+* `/^$/`：主頁面 **`home`**
 
 ***
 
@@ -14,7 +14,7 @@
 * `/user/(?P<serial_number>[a-zA-Z0-9]+)/delete`：刪除使用者 **_完成_** `user_delete`
 ### 單位管理
 * `/user/unit_list`：單位列表 **_完成_** `unit_list`
-* `/user/unit_list/insert`：新增列表 **_完成_** `unit_create`
+* `/user/unit_list/insert`：新增列表 **_完成_** `unit_create`，將 `/user/unit_list/insert` 改為 `/user/unit_list/create`
 * `/user/unit_list/(?P<department_id>[0-9]+)/edit`：編輯單位 **_完成_** `unit_edit`
 * `/user/unit_list/(?P<department_id>[0-9]+)/delete`：刪除單位 **_完成_** `unit_delete`
 * `/user/unit_list/(?P<squadron_name>[\w]+)/edit`：編輯中隊 **_完成_** `squadron_edit`
@@ -33,13 +33,13 @@
 * `/exam/testpaper/create`：新增考卷 **_完成_** `testpaper_create`
 * `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/edit`：編輯考卷 **_完成_** `testpaper_edit`
 * `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/delete`：刪除考卷 **_完成_** `testpaper_delete`
-* `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/pick-question/(?P<question_type>[0-9]+)$`：考卷手動選題 **_完成_** `testpaper_pick`
-* `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/auto-pick-question/(?P<question_type>[0-9]+)$`：考卷自動選題 **_完成_** `testpaper_auto_pick`
+* `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/pick-question/(?P<question_type>[0-9]+)$`：考卷手動選題 **_完成_** `testpaper_pick` 改為 `testpaper_pick_question`
+* `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/auto-pick-question/(?P<question_type>[0-9]+)$`：考卷自動選題 **_完成_** `testpaper_auto_pick` 改為 `testpaper_auto_pick_question`
 ### 受測者群組管理
-* `/exam/group`：受測者群組列表 **_完成_** `group_list`
-* `/exam/group/create`：建立受測者群組 **_完成_** ` group_create`
-* `/exam/group/(?P<group_name>[%\w\d]+)/edit`：編輯受測者群組 **_完成_** `group_edit`
-* `/exam/group/(?P<group_name>[%\w\d]+)/delete`：刪除受測者群組 **_完成_** `group_delete`
+* `/exam/group`：受測者群組列表 **_完成_** `group_list` 改為 `testee_group_list`
+* `/exam/group/create`：建立受測者群組 **_完成_** ` group_create` 改為 `testee_group_create`
+* `/exam/group/(?P<group_name>[%\w\d]+)/edit`：編輯受測者群組 **_完成_** `group_edit` 改為 `testee_group_edit`
+* `/exam/group/(?P<group_name>[%\w\d]+)/delete`：刪除受測者群組 **_完成_** `group_delete` 改為 `testee_group_delete`
 ### 考試公告管理
 * `/exam/proclamation`：考試公告列表 **_完成_** `proclamation_list`
 * `/exam/proclamation/create`：新增公告 **_完成_** `proclamation_create`
@@ -121,25 +121,26 @@
 
 ## 成績檢閱者功能
 * `/score`：所有考試的名稱及平均成績 **_完成_** `score_list_all`
-* `/score/pie$`：所有考試成績圓餅圖 **_完成_** `score_pie`
-* `/score/(?P<exam_id>[0-9]+)`：顯示該次考試所有人的成績 **_完成_** `show_exam`
+* `/score/pie$`：所有考試成績圓餅圖 **_完成_** `score_pie` 這是什麼東西？為何是所有考試，而不是單一考試
+* `/score/(?P<exam_id>[0-9]+)`：顯示該次考試所有人的成績 **_完成_** `show_exam` 改為 `show_given_exam4all`
+* 這裡功能不全，應可以檢視單一受測者的成績 (以時間先後、考試別瀏覽)
 
 ***
 
 ## 受測者功能
 ### 檢閱成績 **_TerryChi_**
-* `/tester`：受測者成績頁面 **_完成_** `tester_exam_score`
-* `/practice/score`：受測者練習成績 **_未完成_** `tester_practice_score`
-* `/tester/pie`：受測者成績圓餅圖 **_完成_** `tester_score_pie`
-
+* `/tester`：受測者成績頁面 **_完成_** `tester_exam_score` `tester` 均應為 `testee`
+* `/practice/score`：受測者練習成績 **_未完成_** `tester_practice_score` 這是單一成績嗎？
+* `/tester/pie`：受測者成績圓餅圖 **_完成_** `tester_score_pie` 這是單一成績嗎？
+* 應可瀏覽自己所有的成績，包含練習及鑑測
 
 ### 平時練習 **_TerryChi_**
-* `/tester/practice/integration`：受測者綜合練習頁面 **_未完成_**
-* `/tester/practice/(?P<practice_type>(listening|reading))`：受測者選擇練習閱讀或是聽力 **_未完成_**
-* `/tester/practice/(?P<practice_id>[0-9]+)/^take/(?P<question_index>[0-9]*)$`：受測者練習頁面 **_未完成_**
-* `` 標註問題
+* `/tester/practice/integration`：受測者綜合練習頁面 **_未完成_** testee_practice_all
+* `/tester/practice/(?P<practice_type>(listening|reading))`：受測者選擇練習閱讀或是聽力 **_未完成_** testee_practice_selected
+* `/tester/practice/(?P<practice_id>[0-9]+)/^take/(?P<question_index>[0-9]*)$`：受測者練習頁面 **_未完成_** testee_practice
+* `` 標註問題 testee_mark_fault_question
 
 ### 模擬鑑測 **_DianWei_**
-* `/tester/simulation-exam`：受測者模擬鑑測列表 **_未完成_**
-* `/tester/simulation-exam/(?P<exam_id>[0-9]+)/take/(?P<question_index>[0-9]*)`：受測者進行模擬鑑測 **_未完成_**
+* `/tester/simulation-exam`：受測者模擬鑑測列表 **_未完成_** testee_sim_exam_list
+* `/tester/simulation-exam/(?P<exam_id>[0-9]+)/take/(?P<question_index>[0-9]*)`：受測者進行模擬鑑測 **_未完成_** testee_sim_exam_take
 
