@@ -128,7 +128,7 @@
 ***
 
 ## 受測者功能
-### 檢閱成績 **_TerryChi_**
+### 檢閱成績 **_TonyChen_**
 * `/tester`：受測者成績頁面 **_完成_** `testee_exam_score` `tester`
 * `/practice/score`：受測者練習成績 **_未完成_** `testee_practice_score` 這是單一成績嗎？
 * `/tester/pie`：受測者成績圓餅圖 **_完成_** `testee_score_pie` 這是單一成績嗎？
