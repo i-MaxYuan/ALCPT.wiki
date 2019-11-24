@@ -10,4 +10,4 @@
 1. flush privileges;`刷新`
 1. quit;`退出`
 1. exit;`退出`
-1. sudo /usr/local/mysql/support-files/mysql.server start`開啟MySQL`
+1. sudo /usr/local/mysql/support-files/mysql.server start`啟動MySQL`
