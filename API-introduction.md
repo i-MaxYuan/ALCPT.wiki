@@ -43,7 +43,7 @@
 ### 考試公告管理
 * `/exam/proclamation`：考試公告列表 **_完成_** `proclamation_list`
 * `/exam/proclamation/create`：新增公告 **_完成_** `proclamation_create`
-* `/exam/proclamation/(?P<proclamation_id>[0-9]+)/detail`：顯示公告 **_完成_** `proclamation_detail`
+* `/exam/proclamation/(?P<proclamation_id>[0-9]+)/detail`：顯示公告內容 **_完成_** `proclamation_detail`
 * `/exam/proclamation/(?P<proclamation_id>[0-9]+)/edit`：編輯公告 **_完成_** `proclamation_edit`
 * `/exam/proclamation/(?P<proclamation_id>[0-9]+)/delete`：刪除公告 **_完成_** `proclamation_delete`
 
