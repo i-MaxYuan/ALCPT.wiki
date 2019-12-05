@@ -119,12 +119,12 @@
    
 ***
 
-## 成績檢閱者功能
-* `/score`：所有考試的名稱及平均成績 **_完成_** `all_exam_score_list`
+## 成績檢閱者功能 **_TonyChen_**
+* `/score`：所有考試的名稱及平均成績 **_未完成_** `all_exam_score_list`
 * `/score/pie$`：單一考試成績圓餅圖 **_未完成_** `score_pie` 
-* `/score/(?P<exam_id>[0-9]+)`：顯示該次考試所有人的成績 **_完成_** `show_given_exam`
+* `/score/(?P<exam_id>[0-9]+)`：顯示該次考試所有人的成績 **_未完成_** `show_given_exam`
+* `/score/testee/(?P<user_id>[0-9]+)`：顯示該受測者的歷次成績 **_未完成_** `show_given_testee`
 * 可以以中隊、系別、年班查看成績
-* 這裡功能不全，應可以檢視單一受測者的成績 (以時間先後、考試別瀏覽)
 
 ***
 
