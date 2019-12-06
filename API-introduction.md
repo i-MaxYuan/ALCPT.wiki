@@ -14,7 +14,7 @@
 * `/user/(?P<serial_number>[a-zA-Z0-9]+)/delete`：刪除使用者 **_完成_** `user_delete`
 ### 單位管理
 * `/user/unit_list`：單位列表 **_完成_** `unit_list`
-* `/user/unit_list/insert`：新增列表 **_完成_** `unit_create`
+* `/user/unit_list/create`：新增列表 **_完成_** `unit_create`
 * `/user/unit_list/(?P<department_id>[0-9]+)/edit`：編輯科系 **_完成_** `department_edit`
 * `/user/unit_list/(?P<department_id>[0-9]+)/delete`：刪除科系 **_完成_** `department_delete`
 * `/user/unit_list/(?P<squadron_name>[\w]+)/edit`：編輯中隊 **_完成_** `squadron_edit`
