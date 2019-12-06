@@ -1,0 +1,1 @@
+MySQL有時因為不明原因自動stop和start，可以進入系統偏好設定中，點選Initialize Database，再start MySQL，接下來就是重新建立好自己的Database就可以正常運作了。
