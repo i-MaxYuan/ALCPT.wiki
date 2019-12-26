@@ -1,123 +1,74 @@
-* `/login`：登入 `login`
-* `/logout`：登出 `logout`
-
 ## 主頁面
 * `/^$/`：主頁面 **`home`**
+
+***
+
+## 使用者系統(Registration)
+* `accounts/login`：登入 **_完成_** `login`
+* `accounts/logout`：登出 **_完成_** `logout`
+* `accounts/profile`：個人資料 **_完成_** `profile`
+* `accounts/<reg_id>/edit`：編輯個人資料 **_完成_** `profile_edit`
+* `accounts/password/change`：更改密碼 **_完成_** `password_change`
 
 ***
 
 ## 系統管理員功能
 ### 使用者管理
 * `/user`：使用者列表 **_完成_** `user_list`
-* `/user/create`：建立使用者 **_完成_** `user_create`
-* `/user/(?P<serial_number>[a-zA-Z0-9]+)`：編輯使用者 **_完成_** `user_edit`
-* `/user/(?P<serial_number>[a-zA-Z0-9]+)/delete`：刪除使用者 **_完成_** `user_delete`
+* `/user/create`：建立使用者（單一） **_完成_** `user_create`
+* `/user/multiCreate`：建立使用者（多重） **_完成_** `user_multiCreate`
+
 ### 單位管理
 * `/user/unit_list`：單位列表 **_完成_** `unit_list`
-* `/user/unit_list/create`：新增列表 **_完成_** `unit_create`
-* `/user/unit_list/(?P<department_id>[0-9]+)/edit`：編輯科系 **_完成_** `department_edit`
-* `/user/unit_list/(?P<department_id>[0-9]+)/delete`：刪除科系 **_完成_** `department_delete`
-* `/user/unit_list/(?P<squadron_name>[\w]+)/edit`：編輯中隊 **_完成_** `squadron_edit`
-* `/user/unit_list/(?P<squadron_name>[\w]+)/delete`：刪除中隊 **_完成_** `squadron_delete`
+* `/user/unit_list/create`：新增單位 **_完成_** `unit_create`
+* `/user/unit_list/<department_id>/edit`：編輯科系 **_未完成_** `department_edit`
+* `/user/unit_list/<department_id>/delete`：刪除科系 **_未完成_** `department_delete`
+* `/user/unit_list/<squadron_name>/edit`：編輯中隊 **_未完成_** `squadron_edit`
+* `/user/unit_list/<squadron_name>/delete`：刪除中隊 **_未完成_** `squadron_delete`
+
+### 考試公告管理
+* `/user/proclamation/create`：新增公告 **_完成_** `proclamation_create`
+* `/user/proclamation/<proclamation_id>/detail`：顯示公告內容 **_完成_** `proclamation_detail`
+* `/user/proclamation/<proclamation_id>/edit`：編輯公告 **_完成_** `proclamation_edit`
+* `/user/proclamation/<proclamation_id>/delete`：刪除公告 **_完成_** `proclamation_delete`
 
 ***
 
 ## 考試管理員功能
 ### 考試管理
 * `/exam`：考試列表 **_完成_** `exam_list`
-* `/exam/create`：建立考試 **_完成_** `exam_create`
-* `/exam/create/(?P<exam_id>[0-9]+)/edit`：編輯考試 **_完成_** `exam_edit`
-* `/exam/create/(?P<exam_id>[0-9]+)/delete`：刪除考試 **_完成_** `exam_delete`
-### 考卷管理
-* `/exam/testpaper`：考卷列表 **_完成_** `testpaper_list`
-* `/exam/testpaper/create`：新增考卷 **_完成_** `testpaper_create`
-* `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/edit`：編輯考卷 **_完成_** `testpaper_edit`
-* `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/delete`：刪除考卷 **_完成_** `testpaper_delete`
-* `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/pick-question/(?P<question_type>[0-9]+)$`：考卷手動選題 **_完成_** `testpaper_pick_question`
-* `/exam/testpaper/(?P<testpaper_name>[%\w\d]+)/auto-pick-question/(?P<question_type>[0-9]+)$`：考卷自動選題 **_完成_** `testpaper_auto_pick_question`
-### 受測者群組管理
-* `/exam/group`：受測者群組列表 **_完成_** `testee_group_list`
-* `/exam/group/create`：建立受測者群組 **_完成_** `testee_group_create`
-* `/exam/group/(?P<group_name>[%\w\d]+)/edit`：編輯受測者群組 **_完成_** `testee_group_edit`
-* `/exam/group/(?P<group_name>[%\w\d]+)/delete`：刪除受測者群組 **_完成_** `testee_group_delete`
-* `/exam/group/(?P<group_name>[%\w\d]+)/detail`：檢視受測者群組成員 **_完成_** `testee_group_detail`
-### 考試公告管理
-* `/exam/proclamation`：考試公告列表 **_完成_** `proclamation_list`
-* `/exam/proclamation/create`：新增公告 **_完成_** `proclamation_create`
-* `/exam/proclamation/(?P<proclamation_id>[0-9]+)/detail`：顯示公告內容 **_完成_** `proclamation_detail`
-* `/exam/proclamation/(?P<proclamation_id>[0-9]+)/edit`：編輯公告 **_完成_** `proclamation_edit`
-* `/exam/proclamation/(?P<proclamation_id>[0-9]+)/delete`：刪除公告 **_完成_** `proclamation_delete`
+* `/exam/create`：建立考試 **_未完成_** `exam_create`
+* `/exam/create/<exam_id>/edit`：編輯考試 **_未完成_** `exam_edit`
+* `/exam/create/<exam_id>/delete`：刪除考試 **_未完成_** `exam_delete`
 
+### 考卷管理
+* `/exam/testpaper/list`：考卷列表 **_完成_** `testpaper_list`
+* `/exam/testpaper/create`：新增考卷 **_完成_** `testpaper_create`
+* `/exam/testpaper/<testpaper_id>/content`：檢視考卷 **_完成_** `view_testpaper_content`
+* `/exam/testpaper/<testpaper_id>/edit`：編輯考卷 **_完成_** `testpaper_edit`
+* `/exam/testpaper/<testpaper_id>/<question_type>/auto_pick`：考卷自動選題 **_完成_** `auto_pick`
+* `/exam/testpaper/<testpaper_id>/<question_type>/manual_pick`：考卷手動選題 **_未完成_** `manual_pick`
+
+### 受測者群組管理
+* `/exam/testee_group`：受測者群組列表 **_完成_** `testee_group_list`
+* `/exam/testee_group/create`：建立受測者群組 **_完成_** `testee_group_create`
+* `/exam/group/<group_id>/edit`：編輯受測者群組 **_完成_** `testee_group_edit`
 
 ***
 
-### 題庫管理員功能 (舊)
-* `/question`：顯示審核過的題目
-* `/question/create`：新增題目
-* `/question/review`：審核題目列表
-* `/question/review/(?P<question_id>[0-9]+)/enable`：審核題目通過
-* `/question/review/(?P<question_id>[0-9]+)/disable`：審核題目未通過
+### 題庫管理員功能
+* `/question`：題庫管理員的題目列表 **_完成_** `tbmanager_question_list`
+* `/question/review`：審核題目列表 **_完成_** `question_review`
+* `/question/<question_id>`/pass：試題審核通過 **_完成_** `question_pass`
+* `/question/<question_id>`/reject：試題退回 **_完成_** `question_reject`
+* `/question/<question_id>`/edit：編輯試題 **_完成_** `question_edit`
 
-### 題庫操作員功能 (舊)
-* `/question_operator`：顯示尚未審核題目
-* `/question_operator/create`：新增題目
-* `/question_operator/(?P<question_id>[0-9]+)/edit`：編輯題目
-* `/question_operator/(?P<question_id>[0-9]+)/delete`：刪除題目
+### 題庫操作員功能
+* `/operator`：題員操作員的題目列表 **_完成_** `tboperator_question_list`
+* `/operator/submit/<question_id>`：送出題目審核 **_完成_** `question_submit`
+* `/operator/<question_id>/edit`：編輯題目 **_完成_** `operator_edit`
+* `/operator/<question_id>/delete`：刪除題目 **_完成_** `question_delete`
 
-## 題庫系統 (新) - 使用角色：題庫管理員及題庫操作員 **_尚未開始進行_**
-* `/question`: `GET` 所有題目列表
-  * filtered by: all/saved/passed/rejected/pending/fault/handled, 全部/暫存/審核通過/審核不通過/等待審核/被回報錯誤/已處理
-      * 題庫管理員允許
-          * 型態：所有題目型態
-          * 狀態：自己新增的題目（狀態為 saved）及其他所有狀態的題目
-      * 題庫管理員不可瀏覽其他人新增且狀態為 saved 的題目（不需要）
-      * 題庫操作員僅允許自己製作且瀏覽狀態為 saved 及 rejected 的題目
-  * kind: listening/reading/grammar, 題目型態
-  * search: 全文關鍵字檢索
-
-  * 顯示欄位：
-     * 題目編號 id
-     * 題目狀態 state
-     * 題目型態 kind
-     * 題目內容 content
-     * 建立人員編號 id
-     * 建立時間 time
-
-* `/question/create`: `GET` 顯示新增題目的頁面; `POST` 新增題目內容，新增題目狀態均為 saved
-   * 題目狀態為 saved 時，均須記錄操作者 id 及時間，其題目編號均為臨時性流水號
-
-* `/question/submit`：送出題目，題目狀態由 saved 改為 pending
-   * 送出 pending 題目時，均須記錄操作者 id 及時間，將題目移入題庫中，並賦予編號
-
-* `/question/(?P<question_id>[0-9]+)/review`: `POST` 審核題目（題庫管理員）
-   * 題目內容、狀態修改，均須記錄修改者 id 及時間
-   * 題目狀態為 passed，不可刪除，只能改為 fault
-   * 題目狀態為 pending，只可以變更為 passed 或 rejected
-      * 可直接改變狀態為 passed 或 rejected （退回）
-      * 可直接編輯題目，將狀態由 pending 改為 passed （不退回）
-   * 題目狀態為 rejected，可以直接刪除
-   * 題目狀態為 fault 時，系統不可刪除，可編輯
-      * 選擇編輯：系統視編輯後的題目為新增題目，該題狀態直接設定為 passed，原題目不刪除，將其狀態改為 handled
-      * 選擇不編輯：管理員可主動改變題目狀態為 handled（放棄該題），或不改變狀態，仍為 fault（管理員欲留待以後處理）
-   * 拒絕原因放在 reason 中
-```
-{
-  "pass": true
-}
-```
-```
-{
-  "pass": false,
-  "reason": "文法錯誤"
-}
-```
-* `/question/(?P<question_id>[0-9]+)/edit`: `GET` 顯示編輯題目的頁面; `POST` 編輯題目內容
-   * 題庫管理員只可編輯狀態為 pending 或是 saved 的題目
-   * 題庫操作員只可編輯狀態為 saved 或是 rejected 的題目
-
-* `/question/(?P<question_id>[0-9]+)`: `DELETE` 刪除題目
-   * 管理員及操作員只可刪除狀態為 saved 及 pending 的題目
-   
 ***
 
 ## 成績檢閱者功能 **_TonyChen_**
@@ -130,19 +81,12 @@
 ***
 
 ## 受測者功能
-### 檢閱成績 **_TonyChen_**
-* `/tester`：受測者成績頁面 **_完成_** `testee_exam_score` `tester`
-* `/practice/score`：受測者歷次練習成績 **_未完成_** `testee_practice_score` 
-* `/tester/pie`：受測者成績圓餅圖(所有考試) **_完成_** `testee_score_pie`
-* 應可瀏覽自己所有的成績，包含練習及鑑測
+### 檢閱成績
+* `/viewer`：成績頁面 **_未完成_** `exam_score_list`
 
-### 平時練習 **_TerryChi_**
-* `/tester/practice/integration`：受測者綜合練習頁面 **_未完成_** `testee_practice_all`
-* `/tester/practice/(?P<practice_type>(listening|reading))`：受測者選擇練習閱讀或是聽力 **_未完成_** `testee_practice_selected`
-* `/tester/practice/(?P<practice_id>[0-9]+)/^take/(?P<question_index>[0-9]*)$`：受測者練習頁面 **_未完成_** `testee_practice`
-* `` 標註問題 `testee_mark_fault_question`
-
-### 模擬鑑測 **_DianWei_**
-* `/tester/simulation-exam`：受測者模擬鑑測列表 **_未完成_** `testee_sim_exam_list`
-* `/tester/simulation-exam/(?P<exam_id>[0-9]+)/take/(?P<question_index>[0-9]*)`：受測者進行模擬鑑測 **_未完成_** `testee_sim_exam_take`
-
+### 平時練習
+* `/testee`：成績紀錄 **_完成_** `testee_score_list`
+* `/testee/exam_list`：測驗紀錄 **_完成_** `testee_exam_list`
+* `/testee/<answersheet_id>/content`：檢視答案卷內容 **_完成_** `view_answersheet_content`
+* `/testee/practice/<kind>(listening|reading)`：建立（聽力｜閱讀）練習 **_完成_** `testee_practice_create`
+* `/testee/practice/<exam_id>/`：成績紀錄 **_完成_** `testee_start_practice`
