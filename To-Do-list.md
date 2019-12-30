@@ -13,3 +13,4 @@
 1. migrate sqlite to MySQL `complete`
 1. Add a 'Report' system to report the issued question. After this, to do No.7
 1. The difficulty in Question should be judged by correct_freq (correct answer rate)
+1. Email Verification `complete`
