@@ -1,5 +1,6 @@
 ## 主頁面
 * `/^$/`：主頁面 **`home`**
+* `/^report/`：問題回報 **`report`**
 
 ***
 
@@ -7,7 +8,8 @@
 * `accounts/login`：登入 **_完成_** `login`
 * `accounts/logout`：登出 **_完成_** `logout`
 * `accounts/profile`：個人資料 **_完成_** `profile`
-* `accounts/<reg_id>/edit`：編輯個人資料 **_完成_** `profile_edit`
+* `accounts/edit/<reg_id>`：編輯個人資料 **_完成_** `profile_edit`
+* `accounts/email_verification`：Email驗證 **_完成_** `email_verification`
 * `accounts/password/change`：更改密碼 **_完成_** `password_change`
 
 ***
@@ -62,6 +64,8 @@
 * `/question/<question_id>`/pass：試題審核通過 **_完成_** `question_pass`
 * `/question/<question_id>`/reject：試題退回 **_完成_** `question_reject`
 * `/question/<question_id>`/edit：編輯試題 **_完成_** `question_edit`
+
+***
 
 ### 題庫操作員功能
 * `/operator`：題員操作員的題目列表 **_完成_** `tboperator_question_list`
