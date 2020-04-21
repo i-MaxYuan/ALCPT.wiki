@@ -1,10 +1,3 @@
-## 主頁面
-* `/^$/`：主頁面 **`home`**
-* `/^report/`：問題回報 **`report`**
-* `/^email_verification/`：Email驗證 **`email_verification`**
-
-***
-
 ## 使用者系統(Registration)
 * `accounts/login`：登入 **_完成_** `login`
 * `accounts/logout`：登出 **_完成_** `logout`
