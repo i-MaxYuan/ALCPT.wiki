@@ -12,6 +12,7 @@
 > xlrd: To read excel file.<br>
 
 ## Version control
+* git
 * SourceTree
 * GitHub
 
