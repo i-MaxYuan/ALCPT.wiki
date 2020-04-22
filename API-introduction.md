@@ -45,7 +45,7 @@
 
 ***
 
-##使用者通知中心
+## 使用者通知中心
 * `/<action>(read | delete)`：已讀／刪除訊息 `proclamation_toggle`
 
 ***
