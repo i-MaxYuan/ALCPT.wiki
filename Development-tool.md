@@ -1,5 +1,5 @@
 ## Development environment
-### Python`3.7`
+### Python`3.8.5`
 ### Package
 * amqp = "==1.4.9"
 * billiard = "==3.3.0.23"
