@@ -7,7 +7,7 @@ https://pipenv-zh.readthedocs.io/zh_CN/latest/basics.html
 
 **Step1** Install Python
 ```bash
-pip3 install python3
+brew install python3
 ```
 
 **Step2** Install pipenv
