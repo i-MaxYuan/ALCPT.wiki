@@ -14,12 +14,3 @@
 ## In progress
 
 ## Completed
-
-1. Import multiple questions at once `complete`
-1. Display multiple questions at once `complete`
-1. layout of creating squadron and unit `complete`
-1. Show the role of the current user `complete`
-1. Show scores in statistical charts `complete`
-1. Separate Student from User. Student may not be able to take the test. Based on User permissions `complete`  
-1. migrate sqlite to MySQL `complete`
-1. Email Verification `complete`
