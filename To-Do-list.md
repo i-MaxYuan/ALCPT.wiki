@@ -13,12 +13,13 @@
 
 
 ## Next up
-1. 更多考試分析--View Testee Score 增加團體平均
+
 
 ## In progress
 
 ## Completed
 1. 建立考試加新增考卷小按鈕
+1. 更多考試分析--View Testee Score 增加團體平均
 ## What the hack!?
 1. Scores can be sorted to display
 1. Will the individual repeat creating the test and skip the notification?
