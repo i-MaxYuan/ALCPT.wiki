@@ -19,14 +19,15 @@
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目 --老劉
 1. 中英雙語網站 --昱婷
 1. 新增題目及系統測試 --子祐
+
 ## Completed
 2020/9/13
 1. 建立考試加新增考卷小按鈕
 1. 更多考試分析--View Testee Score 增加團體平均
-1. 新增預設頭像 --柏豪
 
 2020/9/14
 1. 練習過的題目(Question)可轉換成難易度 -- `PG`
+1. 新增預設頭像 --柏豪
 
 ## What the hack!?
 1. Scores can be sorted to display
