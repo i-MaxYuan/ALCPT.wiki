@@ -11,12 +11,13 @@
 1. jinja2
 1. 自動選題可以選擇類別 ex：考過的題目
 1. system manager 無法刪除 user
+1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
 
 ## In progress
 1. 轉換成無網路版跟有網路版 --柏豪
    > 有網路版的忘記密碼驗證方式 – Email驗證 or 管理者控制 or 安全提示驗證 
    > 無網路版的忘記密碼驗證方式 – 管理者控制 or 安全提示驗證
-1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目 --老劉
+1. 將閱讀的chart和聽力的chart分開
 1. 中英雙語網站 --昱婷
 1. 新增題目及系統測試 --子祐
 
