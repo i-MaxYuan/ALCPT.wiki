@@ -12,6 +12,7 @@
 1. system manager 無法刪除 user
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
 1. 網頁icon
+1. 半夜不能練習 Reading Practice & Listening Practice
 
 ## In progress
 1. 將模板引擎換成jinja2 --`ㄅㄏ`
