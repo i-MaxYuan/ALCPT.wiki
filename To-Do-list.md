@@ -23,6 +23,9 @@
 1. 建立考試加新增考卷小按鈕
 1. 更多考試分析--View Testee Score 增加團體平均
 1. 新增預設頭像 --柏豪
+2020/9/14
+1. 練習過的題目(Question)可轉換成難易度 -- `PG`
+
 ## What the hack!?
 1. Scores can be sorted to display
 1. Will the individual repeat creating the test and skip the notification?
