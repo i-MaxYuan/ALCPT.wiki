@@ -12,6 +12,7 @@
 1. 自動選題可以選擇類別 ex：考過的題目
 1. system manager 無法刪除 user
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
+1. 網頁icon
 
 ## In progress
 1. 轉換成無網路版跟有網路版 --`ㄅㄏ`
