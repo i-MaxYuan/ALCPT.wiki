@@ -1,5 +1,4 @@
 ## No status
-1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
 1. Modify small places into new topics `After Finish the 'Report' system then to do this.`
 1. Questions after being practiced can be added into 'Favorite'
 1. Add a 'Report' system to report the issued question.
@@ -7,21 +6,19 @@
 1. 自動選題可以重複刷新
 1. 手動修改要能列出所有題目
 1. 題目-我的最愛
-1. 轉換成無網路版跟有網路版 
-   有網路版的忘記密碼驗證方式 – Email驗證 or 管理者控制 or 安全提示驗證 
-   無網路版的忘記密碼驗證方式 – 管理者控制 or 安全提示驗證
 1. 考試或練習可以回去改填過的題目
 1. 考試或練習旁邊的題目表當前的題目上色
-1. 新增預設頭像
 1. jinja2
 1. 自動選題可以選擇類別 ex：考過的題目
-1. 中英雙語網站
-
-## Next up
-
 
 ## In progress
-
+1. 新增預設頭像 --柏豪
+1. 轉換成無網路版跟有網路版 --柏豪
+   > 有網路版的忘記密碼驗證方式 – Email驗證 or 管理者控制 or 安全提示驗證 
+   > 無網路版的忘記密碼驗證方式 – 管理者控制 or 安全提示驗證
+1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目 --老劉
+1. 中英雙語網站 --昱婷
+1. 新增題目及系統測試 --子祐
 ## Completed
 1. 建立考試加新增考卷小按鈕
 1. 更多考試分析--View Testee Score 增加團體平均
