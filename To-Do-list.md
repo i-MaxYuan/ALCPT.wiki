@@ -1,8 +1,6 @@
 ## No status
 1. Modify small places into new topics `After Finish the 'Report' system then to do this.`
-1. Questions after being practiced can be added into 'Favorite'
 1. Add a 'Report' system to report the issued question.
-1. The difficulty in Question should be judged by correct_freq (correct answer rate)
 1. 自動選題可以重複刷新
 1. 手動修改要能列出所有題目
 1. 題目-我的最愛
@@ -31,6 +29,9 @@
 1. 練習過的題目(Question)可轉換成難易度 -- `PG`
 1. Exam chart & reading chart & listening chart 分開 -- `PG`
 1. 新增預設頭像 --`ㄅㄏ`
+
+2020/9/17
+1. answersheet_content 每一題可顯示對錯 icon，並將判斷是移到後端（frontend --> backend）
 
 ## What the hack!?
 1. Scores can be sorted to display
