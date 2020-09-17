@@ -11,6 +11,7 @@
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
 1. 網頁icon
 1. 半夜不能練習 Reading Practice & Listening Practice
+1. Exam Record List 題目 **未答完** 或 **直接超時未作答** start button 不會變成 finished 
 
 ## In progress
 1. 將模板引擎換成jinja2 --`ㄅㄏ`
