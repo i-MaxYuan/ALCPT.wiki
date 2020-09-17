@@ -32,7 +32,7 @@
 1. 新增預設頭像 --`ㄅㄏ`
 
 2020/9/17
-1. answersheet_content 每一題可顯示對錯 icon，並將判斷是移到後端（frontend --> backend）
+1. answersheet_content 每一題可顯示對錯 icon，並將判斷是移到後端（frontend --> backend）-- `PG`
 
 ## What the hack!?
 1. Scores can be sorted to display
