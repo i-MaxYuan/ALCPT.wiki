@@ -40,3 +40,6 @@ mysql.server restart
 ```
 
 ### You can use your new password to login now
+
+### Other Problems with mysql
+https://www.mmbyte.com/article/45016.html
