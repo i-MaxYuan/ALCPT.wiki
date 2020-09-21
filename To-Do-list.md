@@ -20,8 +20,12 @@
    > 無網路版的忘記密碼驗證方式 – 管理者控制 or 安全提示驗證
 1. 中英雙語網站 -- `賴小婷`
 1. 新增題目及系統測試 --`Tudou`
+1. 新建 Qusetion我的最愛 頁面 --`ㄅㄏ`
 
 ## Completed
+2020/9/6
+1. 新增Score record 的 Pie chart + Bar chart -- `PG`
+
 2020/9/13
 1. 建立考試加新增考卷小按鈕
 1. 更多考試分析--View Testee Score 增加團體平均
