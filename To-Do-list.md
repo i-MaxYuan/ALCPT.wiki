@@ -21,6 +21,7 @@
 1. 中英雙語網站 -- `賴小婷`
 1. 新增題目及系統測試 --`Tudou`
 1. 新建 Qusetion我的最愛 頁面 --`ㄅㄏ`
+1. 題目-我的最愛 --`PG`
 
 ## Completed
 2020/9/6
@@ -39,7 +40,7 @@
 1. answersheet_content 每一題可顯示對錯 icon，並將判斷式移到後端（frontend --> backend）-- `PG`
 
 2020/9/21
-1. 題目-我的最愛 --`PG`
+
 
 ## What the hack!?
 1. Scores can be sorted to display
