@@ -42,6 +42,9 @@
 2020/9/22
 1. 題目-我的最愛 --`PG`
 
+2020/9/23
+1. 新增 Favorite Question 頁面
+
 ## What the hack!?
 1. Scores can be sorted to display
 1. Will the individual repeat creating the test and skip the notification?
