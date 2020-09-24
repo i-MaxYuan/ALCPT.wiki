@@ -149,7 +149,7 @@
 * `/testee`：成績紀錄 `testee_score_list`
 * `/testee/exam/list`：測驗及練習紀錄 `testee_exam_list`
 * `/testee/exam/favorite_question_list`：題目收藏 `favorite_question_list`
-* `/testee/exam/favorite_question_delete/<question_id>：將題目從題目收藏刪除 `favorite_question_delete`
+* `/testee/exam/favorite_question_delete/<question_id>：將題目從題目收藏刪除  `favorite_question_delete`
 * `/testee/exam/favorite_question/<question_id>/<answer_id>`：將題目加入收藏或刪除收藏 `favorite_question`
 
 ### 練習
