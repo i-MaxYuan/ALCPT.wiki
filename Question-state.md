@@ -6,6 +6,9 @@
 **fault** : 回報錯誤<br>
 **handled** : 錯誤，已處理
 ***
+
+![](https://drive.google.com/drive/u/0/my-drive)
+
 Described as follows:
 * **saved**：The state of all new questions are `saved`. When a question is submitted to the TBManager for review, its state changes to `pending`<br><br>
 * **pending**：All questions waiting for the TBManager review are `pending`. If approved, the state is changed to `passed`; if not approved, the state is `rejected`. The TBManager can write in the reason, the `rejected` question will be returned to the original creator for modification<br><br>
