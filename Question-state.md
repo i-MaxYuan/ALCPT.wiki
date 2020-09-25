@@ -7,7 +7,7 @@
 **handled** : 錯誤，已處理
 ***
 
-![](https://drive.google.com/drive/u/0/my-drive)
+
 
 Described as follows:
 * **saved**：The state of all new questions are `saved`. When a question is submitted to the TBManager for review, its state changes to `pending`<br><br>
