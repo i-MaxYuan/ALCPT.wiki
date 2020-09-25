@@ -45,6 +45,10 @@
 2020/9/23
 1. 新增 Favorite Question 頁面
 
+2020/9/25
+1. 新增 Favorite Question 搜尋功能
+
+
 ## What the hack!?
 1. Scores can be sorted to display
 1. Will the individual repeat creating the test and skip the notification?
