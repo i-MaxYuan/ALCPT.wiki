@@ -72,11 +72,15 @@
 * q_content：試題題目 `Text`
 * difficulty：試題難易度 `PositiveSmallInteger` `default=0`
 * issued_freq：使用次數 `Integer` `default=0`
-* correct_freq：答對次數 `Integer` `default=0`
+* correct_freq：答對率 `Integer` `default=0`
+* q_time：總答題次數 `Integer` `default=0`
+* q_correct_time：答對次數
 * created_time：建立時間 `Datetime`
 * created_by：試題建立者 `FK(User)`
 * update_time：修改時間 `Datetime`
 * last_updated_by：最新修正者 `FK(User)`
+* is_valid：問題是否有效 `Boolean` `default=False`
+* favorite： User 喜歡的 Question `ManyToMany(User)`
 * faulted_reason：問題的錯誤原因 `Char` `default=''`
 * state：題目狀態 `SmallInteger` `default=6`
 > 1：審核通過<br>
