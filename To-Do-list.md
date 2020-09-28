@@ -12,6 +12,8 @@
 1. 網頁icon
 1. 半夜不能練習 Reading Practice & Listening Practice
 1. Exam Record List 題目 **未答完** 或 **直接超時未作答** start button 不會變成 finished 
+1. 本系統題目有，有多少人做過練習，總練習次數，多少人已利用這個系統
+
 
 ## In progress
 1. 將模板引擎換成jinja2 --`ㄅㄏ`
@@ -23,31 +25,35 @@
 1. 新建 Qusetion我的最愛 頁面 --`ㄅㄏ`
 
 
-## Completed
-2020/9/6
-1. 新增Score record 的 Pie chart + Bar chart -- `PG`
+## Completed    
+
+2020/9/25
+1. 新增 Favorite Question 搜尋功能
+
+2020/9/23
+1. 新增 Favorite Question 頁面
+
+2020/9/22
+1. 題目-我的最愛 --`PG`
+
+2020/9/17
+1. answersheet_content 每一題可顯示對錯 icon，並將判斷式移到後端（frontend --> backend）-- `PG`
+
+2020/9/14
+1. 練習過的題目(Question)可轉換成難易度 -- `PG`
+   > 
+
+
+1. Exam chart & reading chart & listening chart 分開 -- `PG`
+1. 新增預設頭像 --`ㄅㄏ`
 
 2020/9/13
 1. 建立考試加新增考卷小按鈕
 1. 更多考試分析--View Testee Score 增加團體平均
 
-2020/9/14
-1. 練習過的題目(Question)可轉換成難易度 -- `PG`
-1. Exam chart & reading chart & listening chart 分開 -- `PG`
-1. 新增預設頭像 --`ㄅㄏ`
-
-2020/9/17
-1. answersheet_content 每一題可顯示對錯 icon，並將判斷式移到後端（frontend --> backend）-- `PG`
-
-2020/9/22
-1. 題目-我的最愛 --`PG`
-
-2020/9/23
-1. 新增 Favorite Question 頁面
-
-2020/9/25
-1. 新增 Favorite Question 搜尋功能
-
+2020/9/6
+1. 新增Score record 頁面 的 Pie chart + Bar chart -- `PG`
+   
 
 ## What the hack!?
 1. Scores can be sorted to display
