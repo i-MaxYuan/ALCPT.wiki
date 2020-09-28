@@ -13,6 +13,7 @@
 1. 半夜不能練習 Reading Practice & Listening Practice
 1. Exam Record List 題目 **未答完** 或 **直接超時未作答** start button 不會變成 finished 
 1. 本系統題目有，有多少人做過練習，總練習次數，多少人已利用這個系統
+1. question edit func fix
 
 
 ## In progress
