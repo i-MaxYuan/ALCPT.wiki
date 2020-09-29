@@ -23,7 +23,14 @@
 1. 新增題目及系統測試 --`Tudou`
 
 
-## Completed    
+## Completed 
+2020/9/30
+1. 修改 exam & practice 計算成績的邏輯 --> `PG`
+   > 待編輯...
+
+2020/9/29
+1. model AnswerSheet 新增 is_tested --> 判斷testee是否有參加考試 -- `PG`
+
 2020/9/28
 1. 將模板引擎換成jinja2 --`ㄅㄏ`
 
