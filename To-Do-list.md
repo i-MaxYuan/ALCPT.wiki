@@ -39,33 +39,51 @@
 
 2020/9/28
 1. 將模板引擎換成jinja2 --`ㄅㄏ`
+   > [一篇文章搞懂Jinja2 Template Engine 模版引擎](https://segmentfault.com/a/1190000018002480)
 
 2020/9/25
-1. 新增 Favorite Question 搜尋功能
+1. 新增 Favorite Question 頁面的 搜尋功能
+   > 功能說明
+   > 1. testee可以以 關鍵字、題目類型、難易度 搜尋收藏的題目
 
 2020/9/23
-1. 新增 Favorite Question 頁面
+1. 新增 Favorite Question 頁面 -- `PG`
+   > 功能說明
+   > 1. testee可瀏覽加到收藏的題目
+   > 1. testee可刪除收藏的題目
+1. Score Record 顯示改版
+   > 說明
+   > tab分為(模擬考成績、閱讀練習成績、聽力練習成績)
+   > 模擬考成績: 顯示 1. Exam成績 2. Exam考試總成績分佈(Bar Chart) 3. Exam考試合格率分析(Pie Chart)
+   > 閱讀練習成績: 顯示 1. Reading成績 2. Reading練習總成績分佈(Bar Chart) 3. Reading練習合格率分析(Pie Chart)
+   > 聽力練習成績: 顯示 1. Listening成績 2. Listening練習總成績分佈(Bar Chart) 3. Listening練習合格率分析(Pie Chart)
 
 2020/9/22
-1. 題目-我的最愛 --`PG`
+1. 曾練習過Exam或Practice的題目可以加到收藏 --`PG`
+   > 功能說明
+   > 1. Score Record --> 點擊某次考試紀錄 --> 可將題目加到收藏 (Question.is_favorite=True)
+   > 1. testee可刪除收藏的題目 (Question.is_favorite=false)
+
 
 2020/9/17
 1. answersheet_content 每一題可顯示對錯 icon，並將判斷式移到後端（frontend --> backend）-- `PG`
+   > 待編輯...
 
 2020/9/14
 1. 練習過的題目(Question)可轉換成難易度 -- `PG`
-   > 
-
+   > 待編輯...
 
 1. Exam chart & reading chart & listening chart 分開 -- `PG`
 1. 新增預設頭像 --`ㄅㄏ`
+   > 功能說明
+   > 再新增user時有預設頭像
 
 2020/9/13
 1. 建立考試加新增考卷小按鈕
 1. 更多考試分析--View Testee Score 增加團體平均
 
 2020/9/6
-1. 新增Score record 頁面 的 Pie chart + Bar chart -- `PG`
+1. 新增 Score record 頁面 的 Pie chart + Bar chart -- `PG`
    
 
 ## What the hack!?
