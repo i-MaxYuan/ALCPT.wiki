@@ -53,10 +53,10 @@
    > 1. testee可刪除收藏的題目
 1. Score Record 顯示改版
    > 說明
-   > tab分為(模擬考成績、閱讀練習成績、聽力練習成績)
-   > 模擬考成績: 顯示 1. Exam成績 2. Exam考試總成績分佈(Bar Chart) 3. Exam考試合格率分析(Pie Chart)
-   > 閱讀練習成績: 顯示 1. Reading成績 2. Reading練習總成績分佈(Bar Chart) 3. Reading練習合格率分析(Pie Chart)
-   > 聽力練習成績: 顯示 1. Listening成績 2. Listening練習總成績分佈(Bar Chart) 3. Listening練習合格率分析(Pie Chart)
+   > * tab分為(模擬考成績、閱讀練習成績、聽力練習成績)
+   > * 模擬考成績: 顯示 1. Exam成績 2. Exam考試總成績分佈(Bar Chart) 3. Exam考試合格率分析(Pie Chart)
+   > * 閱讀練習成績: 顯示 1. Reading成績 2. Reading練習總成績分佈(Bar Chart) 3. Reading練習合格率分析(Pie Chart)
+   > * 聽力練習成績: 顯示 1. Listening成績 2. Listening練習總成績分佈(Bar Chart) 3. Listening練習合格率分析(Pie Chart)
 
 2020/9/22
 1. 曾練習過Exam或Practice的題目可以加到收藏 --`PG`
