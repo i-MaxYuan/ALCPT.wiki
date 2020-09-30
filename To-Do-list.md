@@ -26,7 +26,13 @@
 ## Completed 
 2020/9/30
 1. 修改 exam & practice 計算成績的邏輯 --> `PG`
-   > 待編輯...
+   > 1. Exam建立，testee未參加考試(未點擊start)，考試時間到 -->成績不會結算(None)--> 未參加考試
+   > 1. Exam建立，testee有參加考試(有點擊start)(未答題)(未跳出待時間到) --> 成績結算(有成績)
+   > 1. Exam建立，testee有參加考試(有點擊start)(有答題)(未跳出待時間到) --> 成績結算(有成績)
+   > 1. Exam建立，testee有參加考試(有點擊start)(有答題)(跳出且時間到) --> 成績結算(有成績)
+   
+   > 1. Practice建立，testee有參加考試(未達完題) --> 跳轉 testee_exam_list 繼續作答(成績不會結算(None))
+   > 1. Practice建立，testee有參加考試(達完題) --> 成績結算(有成績)
 
 2020/9/29
 1. model AnswerSheet 新增 is_tested --> 判斷testee是否有參加考試 -- `PG`
