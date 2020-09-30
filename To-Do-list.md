@@ -6,7 +6,6 @@
 1. 考試或練習可以回去改填過的題目
 1. 考試或練習旁邊的題目表當前的題目上色
 1. 自動選題可以選擇類別 ex：考過的題目
-1. system manager 無法刪除 user
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
 1. 網頁icon
 1. 半夜不能練習 Reading Practice & Listening Practice
