@@ -1,7 +1,7 @@
 1. bootstrap(min):v4.5.2 https://getbootstrap.com
 1. awesome-font(all.min):v5.15.0 https://fontawesome.com/start
 1. jquery(slim.min):v3.5.1 https://jquery.com
-1. popper.js:v2.5.3 https://github.com/popperjs/popper-core
+1. popper.js:v1.16.1 https://getbootstrap.com/docs/4.5/getting-started/introduction/
 
 # How to upgrade it
 1. 到網站下載新的版本
