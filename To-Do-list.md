@@ -7,7 +7,6 @@
 1. 考試或練習旁邊的題目表當前的題目上色
 1. 自動選題可以選擇類別 ex：考過的題目
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
-1. 網頁icon
 1. 半夜不能練習 Reading Practice & Listening Practice
 1. Exam Record List 題目 **未答完** 或 **直接超時未作答** start button 不會變成 finished 
 1. 本系統題目有，有多少人做過練習，總練習次數，多少人已利用這個系統
@@ -25,8 +24,12 @@
 
 
 ## Completed 
+2020/10/2
+1. 新增網頁icon --`ㄅㄏ`
+1. 轉換模板為離線版，不聯網版型也不會跑掉 --`ㄅㄏ`
+
 2020/9/30
-1. 修改 exam & practice 計算成績的邏輯 --> `PG`
+1. 修改 exam & practice 計算成績的邏輯 -- `PG`
    > 1. Exam建立，testee未參加考試(未點擊start)，考試時間到 -->成績不會結算(None)--> 未參加考試
    > 1. Exam建立，testee有參加考試(有點擊start)(未答題)(未跳出待時間到) --> 成績結算(有成績)
    > 1. Exam建立，testee有參加考試(有點擊start)(有答題)(未跳出待時間到) --> 成績結算(有成績)
