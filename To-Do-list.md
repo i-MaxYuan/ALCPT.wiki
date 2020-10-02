@@ -23,6 +23,7 @@
 1. 中英雙語網站 -- `賴小婷`
 1. 新增題目及系統測試 --`Tudou`
 1. 判斷proclamation是考試還是其他reply --`PG`
+1. exam record list 的 pagination
 
 
 ## Completed 
