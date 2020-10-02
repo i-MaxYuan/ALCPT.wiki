@@ -75,7 +75,7 @@
 1. Exam chart & reading chart & listening chart 分開 -- `PG`
 1. 新增預設頭像 --`ㄅㄏ`
    > 功能說明
-   > 再新增user時有預設頭像
+   > 在新增user時有預設頭像
 
 2020/9/13
 1. 建立考試加新增考卷小按鈕
