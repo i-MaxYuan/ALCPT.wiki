@@ -24,7 +24,8 @@
 1. 新增題目及系統測試 --`Tudou`
 1. 判斷proclamation是考試還是其他reply --`PG`
 1. exam record list 的 pagination
-
+1. student_id已存在重複輸入不會噴錯
+1. create_user reg_id有空白鍵等特殊字元會噴錯
 
 ## Completed 
 2020/10/2
