@@ -31,6 +31,7 @@
 1. 新增網頁icon --`ㄅㄏ`
 1. 轉換模板為離線版 --`ㄅㄏ`
    > 不連網版型也不會跑掉，順帶調整了結構，以後無需再一個一個檔案修改
+   > 將相關 css檔 存在 static
 1. 新增 viewer --> viewer Testee Score --> exam score detail 成績考核 --`PG`
    > * 平均分數
    > * 考生人數
