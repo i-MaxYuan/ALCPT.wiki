@@ -8,7 +8,6 @@
 1. 自動選題可以選擇類別 ex：考過的題目
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
 1. 半夜不能練習 Reading Practice & Listening Practice
-1. Exam Record List 題目 **未答完** 或 **直接超時未作答** start button 不會變成 finished 
 1. 本系統題目有，有多少人做過練習，總練習次數，多少人已利用這個系統
 1. question edit func fix
 1. 成績趨勢分析
