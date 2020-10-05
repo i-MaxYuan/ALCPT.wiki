@@ -16,6 +16,7 @@
 1. 系統管理員可以刪除user
 
 
+
 ## In progress
 1. 轉換成無網路版跟有網路版 --`ㄅㄏ`
    > 有網路版的忘記密碼驗證方式 – Email驗證 or 管理者控制 or 安全提示驗證 
@@ -26,6 +27,7 @@
 1. exam record list 的 pagination
 1. student_id已存在重複輸入不會噴錯
 1. create_user reg_id有空白鍵等特殊字元會噴錯
+1. 成績考核toggle
 
 ## Completed 
 2020/10/2
