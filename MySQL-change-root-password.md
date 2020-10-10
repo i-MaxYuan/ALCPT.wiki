@@ -43,3 +43,6 @@ mysql.server restart
 
 ### Other Problems with mysql
 https://www.mmbyte.com/article/45016.html
+
+`import pymysql
+pymysql.install_as_MySQLdb()`
