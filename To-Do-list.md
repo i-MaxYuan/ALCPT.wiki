@@ -28,7 +28,10 @@
 1. create_user reg_id有空白鍵等特殊字元會噴錯
 1. 成績考核toggle
 
-## Completed 
+## Completed
+2020/10/11
+1. Testpaer edit 頁面題目可以reset重新pick
+ 
 2020/10/10
 1. 透過url可轉換不同語言
    > ex 127.0.0.1/zh/
