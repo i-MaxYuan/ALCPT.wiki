@@ -3,7 +3,6 @@
 1. Add a 'Report' system to report the issued question.
 1. 自動選題可以重複刷新
 1. 手動修改要能列出所有題目
-1. 考試或練習可以回去改填過的題目
 1. 考試或練習旁邊的題目表當前的題目上色
 1. 自動選題可以選擇類別 ex：考過的題目
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
