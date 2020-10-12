@@ -28,11 +28,14 @@
 1. 成績考核toggle
 
 ## Completed
+2020/10/12
+1. header bar 加上 icon
+
 2020/10/11
 1. Testpaer edit 頁面題目可以reset重新pick
  
 2020/10/10
-1. 透過url可轉換不同語言
+1. 透過url可轉換不同語言 -- 翻譯中...
    > ex 127.0.0.1/zh/
 
 2020/10/9
@@ -119,4 +122,4 @@
 ## What the hack!?
 1. Scores can be sorted to display
 1. Will the individual repeat creating the test and skip the notification?
-1. Automatic announcement or system help announcement after adding
+1. Automatic announcement or system help announcement after adding> > > > 
