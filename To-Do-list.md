@@ -28,8 +28,24 @@
 1. 成績考核toggle
 
 ## Completed
+202010/14
+Exam 和 Practice增加表統計表+正確率stack bar --`PG`
+>功能說明
+> Exam(當人數超過一個人時
+> 成績考核: 你的成績、平均分數、考生人數（有參加考試的人）、名次、PR值
+> 答題正確率的 stack bar:  listening 與 reading 
+
+> Reading Practice
+> 成績考核: 你的成績
+> 答題正確率的 stack bar: reading 
+
+> Listening Practice
+> 成績考核: 你的成績
+> 答題正確率的 stack bar: listening
+
+
 2020/10/12
-1. header bar 加上 icon
+1. header bar 加上 icon --`PG`
 
 2020/10/11
 1. Testpaer edit 頁面題目可以reset重新pick
