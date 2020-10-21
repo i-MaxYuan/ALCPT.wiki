@@ -33,29 +33,37 @@
 ## Completed
 
 2020/10/21
+
 1.fix reading question multiple create功能 -- `PG`
 1.fix 建立新的exam, exam name 存在過不可建立 -- `PG`
 1.新增 Notification Center 頁面 -- `PG`
 
 2020/10/20
+
 1.sidebar改版 -- `PG`
 1.header改版 -- `PG`
 1.新增 Answering頁面無法點擊右鍵或複製題目 -- `PG`
 
 2020/10/19
+
 1.manual pick 限制題數功能fix -- `PG`
 
+
 2020/10/17
+
 1.About改版 -- `PG`
 1.各個page的css與js歸至獨立file -- `PG`
 > testpaper_list.html
 > testpaper_list.css
 > testpaper_list.js
 
+
 2020/10/15
+
 1. 修正TBManager+TBOperator可用之function --`PG`
 1. 新增 header dropdown 的icon -- `PG`
 1. 中文版更新 -- `Lai`
+
 
 2020/10/14
 1. Exam 和 Practice增加表統計表+正確率stack bar --`PG`
