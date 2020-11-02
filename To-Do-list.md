@@ -29,7 +29,9 @@
 1. student_id已存在重複輸入不會噴錯
 1. create_user reg_id有空白鍵等特殊字元會噴錯
 1. 成績考核toggle
-1. 修正翻譯 --`TD`
+1. 修正英翻中 --`TD`
+
+
 ## Completed
 
 2020/10/21
