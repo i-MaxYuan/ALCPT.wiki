@@ -23,13 +23,13 @@
 1. 在考試加一個時鐘
 1. 折疊
 1. table
-1. 新增題目及系統測試 --`Tudou`
+1. 新增題目及系統測試 --`TD`
 1. 判斷proclamation是考試還是其他reply --`PG`
 1. exam record list 的 pagination
 1. student_id已存在重複輸入不會噴錯
 1. create_user reg_id有空白鍵等特殊字元會噴錯
 1. 成績考核toggle
-
+1. 修正翻譯 --`TD`
 ## Completed
 
 2020/10/21
