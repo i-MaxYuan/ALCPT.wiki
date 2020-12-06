@@ -31,14 +31,17 @@
 1. create_user reg_id有空白鍵等特殊字元會噴錯
 1. 成績考核toggle
 1. 修正英翻中 --`TD`
-1. 考試難易度
-   * 以正確率(correct_freq)區分
-     --> 修正：正確率不會轉換成難易度
-   * 以難易度(difficulty)區分(default)
+
 
 
 
 ## Completed
+
+2020/11/6
+1. 考試難易度
+   * 以正確率(correct_freq)區分
+     --> 修正：正確率不會轉換成難易度
+   * 以難易度(difficulty)區分(default)
 
 2020/10/21
 1. fix reading question multiple create功能 -- `PG`
