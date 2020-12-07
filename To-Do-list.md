@@ -31,11 +31,12 @@
 1. create_user reg_id有空白鍵等特殊字元會噴錯
 1. 成績考核toggle
 1. 修正英翻中 --`TD`
-
-
-
+1. 頁面pagination problem
 
 ## Completed
+
+2020/11/7
+1. 修復 popper.min.js.map error
 
 2020/11/6
 1. 考試難易度
