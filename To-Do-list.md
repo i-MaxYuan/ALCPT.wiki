@@ -34,6 +34,9 @@
 1. 頁面pagination problem
 
 ## Completed
+2020/11/8
+1. ALCPT stable version online
+   database: /home/how/dumps/Dump20201207(stable).sql
 
 2020/11/7
 1. 修復 popper.min.js.map error
