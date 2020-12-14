@@ -34,9 +34,25 @@
 1. 頁面pagination problem
 
 ## Completed
+
+2020/11/10
+Model 新增 
+    * User 新增 level(等級)，experience(經驗值) 欄位
+    * 新增 Achievement(成就)，UserAchievement  
+* 系統管理員
+    1. 成就系統列表
+    1. 新增成就
+    
+* 受測者
+    1. 成就列表
+    1. 接取成就
+    > * 不同成就會有相對應的成接
+    > * 當接取的成就條件「未達成」的話為「未完成的成就」
+    > * 當接取的成就條件「已達成」的話就會自動轉為「完成的成就」
+
 2020/11/8
 1. ALCPT stable version online
-   database: /home/how/dumps/Dump20201207(stable).sql
+   * database: /home/how/dumps/Dump20201207(stable).sql
 
 2020/11/7
 1. 修復 popper.min.js.map error
