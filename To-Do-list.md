@@ -36,7 +36,8 @@
 ## Completed
 
 2020/11/10
-Model 新增 
+
+* Model 新增 
     * User 新增 level(等級)，experience(經驗值) 欄位
     * 新增 Achievement(成就)，UserAchievement  
 * 系統管理員
