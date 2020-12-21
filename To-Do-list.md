@@ -9,11 +9,8 @@
 1. 0000~0059不能練習 Reading Practice & Listening Practice
 1. 本系統題目有，有多少人做過練習，總練習次數，多少人已利用這個系統
 1. question edit func fix
-1. 成績趨勢分析
-1. 對特定使用者發送通知
-1. 系統管理員可以刪除user（考試過的不行
-1. 限制個人檔案中，圖片檔案大小上限.檔案格式
 1. exam刪除報錯
+
 1. 轉換成無網路版跟有網路版
    > 有網路版的忘記密碼驗證方式 – Email驗證 or 管理者控制 or 安全提示驗證 
    > 無網路版的忘記密碼驗證方式 – 管理者控制 or 安全提示驗證
@@ -22,16 +19,11 @@
 
 ## In progress
 1. 在考試加一個時鐘
-1. 折疊
-1. table
 1. 新增題目及系統測試 --`TD`
-1. 判斷proclamation是考試還是其他reply --`PG`
-1. exam record list 的 pagination
-1. student_id已存在重複輸入不會噴錯
-1. create_user reg_id有空白鍵等特殊字元會噴錯
+1. student_id已存在重複輸入不會噴錯 --`PG`
+1. create_user reg_id有空白鍵等特殊字元會噴錯 --`PG`
 1. 成績考核toggle
 1. 修正英翻中 --`TD`
-1. 頁面pagination problem
 
 ## Completed
 
