@@ -1,15 +1,10 @@
 ## No status
 1. Modify small places into new topics `After Finish the 'Report' system then to do this.`
 1. Add a 'Report' system to report the issued question.
-1. 自動選題可以重複刷新
-1. 手動修改要能列出所有題目
-1. 考試或練習旁邊的題目表當前的題目上色
 1. 自動選題可以選擇類別 ex：考過的題目
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
 1. 0000~0059不能練習 Reading Practice & Listening Practice
 1. 本系統題目有，有多少人做過練習，總練習次數，多少人已利用這個系統
-1. question edit func fix
-1. exam刪除報錯
 1. showcase 不自動下載及播放影片
 
 
