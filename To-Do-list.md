@@ -6,6 +6,7 @@
 1. 0000~0059不能練習 Reading Practice & Listening Practice
 1. 本系統題目有，有多少人做過練習，總練習次數，多少人已利用這個系統
 1. showcase 不自動下載及播放影片
+1. 不同的IP可以登入同一個帳戶？
 
 
 ## In progress
