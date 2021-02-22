@@ -4,7 +4,6 @@
 1. 自動選題可以選擇類別 ex：考過的題目
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
 1. 0000~0059不能練習 Reading Practice & Listening Practice
-1. 本系統題目有，有多少人做過練習，總練習次數，多少人已利用這個系統
 1. showcase 不自動下載及播放影片
 1. 不同的IP可以登入同一個帳戶？
 1. mail
