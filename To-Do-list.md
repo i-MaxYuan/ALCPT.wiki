@@ -15,6 +15,12 @@
 1. 成績考核toggle
 
 ## Completed
+2021/3/15
+* 更新leaderboard
+  * 模擬考成績
+  * 等級排名
+* TestManager創建testpaper可用難易度選題目
+
 2021/2/22
 * fix 創建user stu_id 可重複問題  
 
