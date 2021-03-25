@@ -4,7 +4,6 @@
 1. 自動選題可以選擇類別 ex：考過的題目
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
 1. 0000~0059不能練習 Reading Practice & Listening Practice
-1. 目前系統可以接受不同的IP可以同時登入同一個帳戶 -3/24 ㄏㄅㄏ已修正
 1. 檢測成績結算頁面
 
 
@@ -15,6 +14,8 @@
 1. 成績考核toggle
 
 ## Completed
+2021/3/24
+* 修正一個帳戶可同時被多個瀏覽器登入 --`ㄅㄏ`
 2021/3/15
 * 更新leaderboard
   * 模擬考成績
