@@ -1,18 +1,68 @@
-題目共有六種**狀態** `state`：<br>
-**saved** : 暫存<br>
-**passed** : 審核通過<br>
-**rejected** : 審核未通過<br>
-**pending** : 等待審核<br>
-**fault** : 回報錯誤<br>
-**handled** : 錯誤，已處理
+# 題目狀態圖表
+
+題目狀態簡介
+======
+
+![](https://t3764800.p.clickup-attachments.com/t3764800/c609a722-cb82-4235-82bf-86ac3275b508/image.png)
+
+  
+
+題目狀態圖係於系統內題目於不同狀態下不同角色可對題目進行處理以及修改之權限
+
+  
+
+題目共有六種**狀態** `state`：
+
+  **1\. passed** : 審核通過
+
+  **2\. reject** : 審核未通過
+
+  **3\. pending** : 等待審核
+
+  **4\. faulty** : 回報錯誤
+
+  **5\. handled** : 錯誤，已處理
+
+  **6\. saved** : 暫存
+
 ***
 
 
+  
 
-Described as follows:
-* **saved**：The state of all new questions are `saved`. When a question is submitted to the TBManager for review, its state changes to `pending`<br><br>
-* **pending**：All questions waiting for the TBManager review are `pending`. If approved, the state is changed to `passed`; if not approved, the state is `rejected`. The TBManager can write in the reason, the `rejected` question will be returned to the original creator for modification<br><br>
-* **passed**：Questions passed by the TBManager are `passed` and become the official questions in the question bank<br><br>
-* **rejected**：The state of the questions that the TBManager fails to pass the review is `rejected`, and the system will return the questions that fail the review to the original creator for modification<br><br>
-* **fault**：Questions with a state of `Passed` can be found and reported by the testee in normal practice. The question will not be deleted, but will be marked as `fault`. The TBManager can review and modify it. After the modification is completed, a new question and original question are generated. Changed the state to `handled` to avoid subsequent distress<br><br>
-* **handled**：Questions with a state of `fault`, after being modified by TBManager<br><br>
+以下條列各角色對於不同題目狀態處理之權限：
+
+## 題庫操作員
+
+  1\. 將題目與答案匯入資料庫（ (`saved`）
+
+  *   **題庫操作員**可將題目匯入系統。
+
+  2\. 修改題目 （（`saved`）
+
+  *   **題庫操作員**可以對已匯入的題目進行修改更新，包含試題問題及答案。
+
+  3\. 送出題目（（`pending` ）
+
+  *   確認題目無誤後**題庫操作員**可將題目送出(`submit`)，題目狀態(`saved` --> `pending`)，交由題庫管理員對題目做最後審核。
+
+***
+
+## 題庫管理員
+
+  1\. 瀏覽審核通過之題目（`passed`）
+  *   題庫管理員可以瀏覽題目狀態為`passed`的題目
+
+  2\. 處理受測者回報有問題之題目
+
+  *   受測者如果回報有問題之題目，題目狀態會由(`passed` --> `faulty`)，如果題目經由題庫管理員確認無誤，可以重新使題目通過審核（`faulty` --> `passed`），若題庫管理員在更新題目後題目狀態會由（`faulty` --> `handled`）
+
+  3\. 駁回題目 （`pending` --> `rejected`）
+
+  *   當題目無法審核通過時，題庫管理員可以駁回題目（`pending` --> `rejected`），將題目送回**題庫操作員處理。
+
+***
+
+## 受測者
+
+  1.受測者可以回報有問題之試題，試題狀態由（`passed` --> `faulty`），faulty的題目會由 題庫管理員重新進行審核。
