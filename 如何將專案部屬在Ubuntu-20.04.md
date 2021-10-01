@@ -13,7 +13,7 @@ git clone https://github.com/i-MaxYuan/ALCPT.git
  sudo mysql_secure_installation   
  mysql -u root -p
 ```
-密碼相關設定請參照CentOS安裝篇
+密碼相關設定請參照CentOS 7安裝篇
 ### 3. 安裝pipenv
 ```
 pip install pipenv
