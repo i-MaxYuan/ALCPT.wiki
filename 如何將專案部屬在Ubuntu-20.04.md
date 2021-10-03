@@ -53,13 +53,57 @@ mysql -u root -p alcpt < Dump20210315.sql
 ./manage.py migrate
 ./manage.py runserver 0.0.0.0:8000
 ```
-### 9. 安裝uwsgi及nginx
+使用browser確認alcpt已可正常執行後，使用ctrl-c中止django server執行。
+
+### 9. 安裝nginx
 ```
 sudo apt install nginx
 ```
-安裝完後，ubuntu會自行啟動nginx，並綁定port 80。
-可用瀏覽器，或用curl查看localhost查看nginx的歡迎頁面
+安裝完後，ubuntu 會自行啟動 nginx，並綁定 port 80，
+可用瀏覽器，或用 curl 查看 localhost 查看 nginx 的歡迎頁面
 
+修改 ALCPT_nginx.conf, 首先，將其中的
+```
+upstream django {
+    server unix:///home/how/ALCPT/ALCPT.sock; # for a file socket
+    # server 127.0.0.1:8001; # for a web port socket (we'll use this first)
+}
+```
+改為
+```
+upstream django {
+    # server unix:///home/how/ALCPT/ALCPT.sock; # for a file socket
+    server unix:///tmp/ALCPT.sock;
+    # server 127.0.0.1:8001; # for a web port socket (we'll use this first)
+}
+```
+再修改 server block 中 alcpt 所有相關資源及絕對路徑，如server_name,  如為本機則為127.0.0.1, 如有IP, 則設定IP
+還有media, static, 及Django相關資源，如
+```
+   # Django media
+    location /media  {
+        alias /home/max/ALCPT/media;  # your Django project's media files - amend as required
+    }
+
+    location /static {
+        alias /home/max/ALCPT/static; # your Django project's static files - amend as required
+    }
+
+    # Finally, send all non-media requests to the Django server.
+    location / {
+        uwsgi_pass  django;
+        include     /home/max/ALCPT/uwsgi_params; # the uwsgi_params file you installed
+    }
+```
+在 /etc/nginx/sites-enabled 中產生連結檔
+```
+sudo ln -s /home/your_home_dir/ALCPT/ALCPT_nginx.conf /etc/nginx/sites-enabled/ALCPT_nginx.conf
+```
+重新啟動 nginx
+```
+sudo /etc/init.d/nginx restart
+```
+### 10. 安裝uwsgi
 在pipenv環境下執行
 ```
 pip install uwsgi
