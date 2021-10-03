@@ -28,11 +28,11 @@ sudo apt install libssl-dev
 sudo apt install libmysqlclient-dev
 pip install mysqlclient
 ```
-### 5. 使用pipenv安裝alcpt
+### 5. 使用 pipenv 安裝 alcpt
 ```
 pipenv install
 ```
-### 6. 進入pyenv開發環境
+### 6. 進入 pyenv 開發環境
 ```
 pipenv shell
 ```
@@ -44,16 +44,16 @@ mysql -u root -p
 ```
 create database alcpt;
 ```
-在terminal中執行以下命令，將測試資料庫restore
+在 terminal 中執行以下命令，將測試資料庫 restore
 ```
 mysql -u root -p alcpt < Dump20210315.sql
 ```
-### 8. 啟動alcpt系統
+### 8. 啟動 alcpt 系統
 ```
 ./manage.py migrate
 ./manage.py runserver 0.0.0.0:8000
 ```
-使用browser確認alcpt已可正常執行後，使用ctrl-c中止django server執行。
+使用 browser 確認 alcpt 已可正常執行後，使用 ctrl-c 中止 django server 執行。
 
 ### 9. 安裝nginx
 ```
@@ -77,8 +77,8 @@ upstream django {
     # server 127.0.0.1:8001; # for a web port socket (we'll use this first)
 }
 ```
-再修改 server block 中 alcpt 所有相關資源及絕對路徑，如server_name,  如為本機則為127.0.0.1, 如有IP, 則設定IP
-還有media, static, 及Django相關資源，如
+再修改 server block 中 alcpt 所有相關資源及絕對路徑，如server_name,  如為本機則為127.0.0.1, 如有IP, 則設定IP。
+還需修改 media, static, 及 Django 相關資源，如
 ```
    # Django media
     location /media  {
@@ -104,8 +104,22 @@ sudo ln -s /home/your_home_dir/ALCPT/ALCPT_nginx.conf /etc/nginx/sites-enabled/A
 sudo /etc/init.d/nginx restart
 ```
 ### 10. 安裝uwsgi
-在pipenv環境下執行
+在pipenv環境下安裝uwsgi
 ```
 pip install uwsgi
 ```
-安裝uwsgi
+我們也需要修改 ALCPT_uwsgi.ini 其中相關的設定：
+```
+chdir = /your/alcpt/root/dir
+home = /your/virtualenv/dir
+socket = /tmp/ALCPT.sock
+chmod-sock = 666
+```
+其中的 socket 位置需與 nginx upstream django 中的 socket 路徑一致，否則 nginx 與 uwsgi 無法使用 socket 通訊。
+chmod-sock 則是設定 socket 的使用權限，666 或是 664 看哪個 ok。
+
+存擋後，啟動 uwsgi
+```
+uwsgi --ini ALCPT_uwsgi.ini
+```
+使用 browser，瀏覽 localhost 或設定的 IP，確定 ALCPT 可以正常運作
