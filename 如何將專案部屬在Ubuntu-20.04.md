@@ -108,18 +108,21 @@ sudo /etc/init.d/nginx restart
 ```
 pip install uwsgi
 ```
-我們也需要修改 ALCPT_uwsgi.ini 其中相關的設定：
+修改 ALCPT_uwsgi.ini 其中相關的設定：
 ```
 chdir = /your/alcpt/root/dir
 home = /your/virtualenv/dir
 socket = /tmp/ALCPT.sock
 chmod-sock = 666
 ```
-其中的 socket 位置需與 nginx upstream django 中的 socket 路徑一致，否則 nginx 與 uwsgi 無法使用 socket 通訊。
+virtualenv 的位置通常在 your_home_dir/.local/share/virtualenvs/.../, 注意需絕對路徑，不可用 ~!
+socket 位置需與 nginx upstream django 中的 socket 路徑一致，否則 nginx 與 uwsgi 無法使用 socket 通訊。
 chmod-sock 則是設定 socket 的使用權限，666 或是 664 看哪個 ok。
 
-存擋後，啟動 uwsgi
+### 11. 使用 uwsgi 執行 ALCPT-Django
+
+啟動 uwsgi, 並執行 ALCPT
 ```
 uwsgi --ini ALCPT_uwsgi.ini
 ```
-使用 browser，瀏覽 localhost 或設定的 IP，確定 ALCPT 可以正常運作
+使用 browser，瀏覽 localhost 或設定的 IP，確定 ALCPT 可以正常運作！
