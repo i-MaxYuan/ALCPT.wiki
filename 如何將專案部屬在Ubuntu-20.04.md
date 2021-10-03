@@ -44,12 +44,24 @@ mysql -u root -p
 ```
 create database alcpt;
 ```
-在terminal中執行以下命令，回存測試資料庫
+在terminal中執行以下命令，將測試資料庫restore
 ```
 mysql -u root -p alcpt < Dump20210315.sql
 ```
 ### 8. 啟動alcpt系統
 ```
 ./manage.py migrate
-./manage.py runserver
+./manage.py runserver 0.0.0.0:8000
 ```
+### 9. 安裝uwsgi及nginx
+```
+sudo apt install nginx
+```
+安裝完後，ubuntu會自行啟動nginx，並綁定port 80。
+可用瀏覽器，或用curl查看localhost查看nginx的歡迎頁面
+
+在pipenv環境下執行
+```
+pip install uwsgi
+```
+安裝uwsgi
