@@ -113,7 +113,7 @@ pip install uwsgi
 chdir = /your/alcpt/root/dir
 home = /your/virtualenv/dir
 socket = /tmp/ALCPT.sock
-chmod-sock = 666
+chmod-sock = 666 or 664
 ```
 virtualenv 的位置通常在 your_home_dir/.local/share/virtualenvs/.../, 注意需絕對路徑，不可用 '~' !
 
