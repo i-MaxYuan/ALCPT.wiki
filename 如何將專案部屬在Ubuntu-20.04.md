@@ -115,8 +115,10 @@ home = /your/virtualenv/dir
 socket = /tmp/ALCPT.sock
 chmod-sock = 666
 ```
-virtualenv 的位置通常在 your_home_dir/.local/share/virtualenvs/.../, 注意需絕對路徑，不可用 ~!
+virtualenv 的位置通常在 your_home_dir/.local/share/virtualenvs/.../, 注意需絕對路徑，不可用 '~' !
+
 socket 位置需與 nginx upstream django 中的 socket 路徑一致，否則 nginx 與 uwsgi 無法使用 socket 通訊。
+
 chmod-sock 則是設定 socket 的使用權限，666 或是 664 看哪個 ok。
 
 ### 11. 使用 uwsgi 執行 ALCPT-Django
