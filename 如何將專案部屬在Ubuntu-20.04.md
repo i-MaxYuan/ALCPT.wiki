@@ -1,10 +1,10 @@
-由於Ubuntu 20.04預設安裝中已有Python 3.8, pip及git，因此安裝起來會較CentOS 7方便許多。
+由於 Ubuntu 20.04 預設安裝中已有 Python 3.8, pip 及 git，因此安裝起來會較 CentOS 7 方便許多。
 
 ### 1. 安裝專案  
 ```
 git clone https://github.com/i-MaxYuan/ALCPT.git   
 ```
-### 2. 安裝MySQL 8.0
+### 2. 安裝 MySQL 8.0
 ```
  wget https://dev.mysql.com/get/mysql-apt-config_0.8.16-1_all.deb   
  sudo dpkg -i mysql-apt-config_0.8.16-1_all.deb   
@@ -13,13 +13,9 @@ git clone https://github.com/i-MaxYuan/ALCPT.git
  sudo mysql_secure_installation   
  mysql -u root -p
 ```
-密碼相關設定請參照CentOS 7安裝篇
-### 3. 安裝pipenv
-```
-pip install pipenv
-python -m pip install --upgrade pip
-```
-### 4. 安裝mysqlclient所需的library
+密碼相關設定請參照 CentOS 7安裝篇
+
+### 3. 安裝 mysqlclient 所需的 library
 ```
 sudo apt install python3-dev build-essential
 sudo apt install libssl1.1
@@ -28,19 +24,11 @@ sudo apt install libssl-dev
 sudo apt install libmysqlclient-dev
 pip install mysqlclient
 ```
-### 5. 使用 pipenv 安裝 alcpt
-```
-pipenv install
-```
-### 6. 進入 pyenv 開發環境
-```
-pipenv shell
-```
-### 7. 建立所需資料庫
+### 4. 建立 ALCPT 所需資料庫
 ```
 mysql -u root -p
 ```
-使用以下命令新增一DB
+使用以下命令新增一個 DB
 ```
 create database alcpt;
 ```
@@ -48,6 +36,21 @@ create database alcpt;
 ```
 mysql -u root -p alcpt < Dump20210315.sql
 ```
+### 5. 安裝 pipenv
+```
+pip install pipenv
+python -m pip install --upgrade pip
+```
+
+### 6. 使用 pipenv 安裝 alcpt 運作環境
+```
+pipenv install
+```
+### 7. 啟動 pyenv 開發環境
+```
+pipenv shell
+```
+
 ### 8. 啟動 alcpt 系統
 ```
 ./manage.py migrate
