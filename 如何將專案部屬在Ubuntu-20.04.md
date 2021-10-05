@@ -58,7 +58,7 @@ pipenv shell
 ```
 使用 browser 確認 alcpt 已可正常執行後，使用 ctrl-c 中止 django server 執行。
 
-### 9. 安裝nginx
+### 9. 安裝 nginx
 ```
 sudo apt install nginx
 ```
@@ -106,8 +106,10 @@ sudo ln -s /home/your_home_dir/ALCPT/ALCPT_nginx.conf /etc/nginx/sites-enabled/A
 ```
 sudo /etc/init.d/nginx restart
 ```
-### 10. 安裝uwsgi
+### 10. 安裝 uwsgi
+
 在pipenv環境下安裝uwsgi
+
 ```
 pip install uwsgi
 ```
