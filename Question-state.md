@@ -1,4 +1,5 @@
 # 題目狀態圖表
+![diagram of question state](https://user-images.githubusercontent.com/74542155/138725369-31b549e0-c048-4e3d-8f1c-e6b2819a594d.png)
 
 題目狀態簡介
 ======
