@@ -126,7 +126,18 @@ socket 位置需與 nginx upstream django 中的 socket 路徑一致，否則 ng
 
 chmod-sock 則是設定 socket 的使用權限，666 或是 664 看哪個 ok。
 
-### 11. 使用 uwsgi 執行 ALCPT-Django
+### 11. 安裝中翻英頁面
+
+安裝gettext
+```
+sudo apt-get install gettext
+```
+執行以下指令，生成.mo檔，即完成中英頁面設定
+```
+./manage.py compilemessages
+```
+
+### 12. 使用 uwsgi 執行 ALCPT-Django
 
 啟動 uwsgi, 並執行 ALCPT
 ```
