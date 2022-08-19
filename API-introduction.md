@@ -149,7 +149,7 @@
 * `/testee`：成績紀錄 `testee_score_list`
 * `/testee/exam/list`：測驗及練習紀錄 `testee_exam_list`
 * `/testee/exam/favorite_question_list`：題目收藏 `favorite_question_list`
-* `/testee/exam/favorite_question_delete/<question_id>：將題目從題目收藏刪除  `favorite_question_delete`
+* `/testee/exam/favorite_question_delete/<question_id>：將題目從題目收藏刪除 `favorite_question_delete`
 * `/testee/exam/favorite_question/<question_id>/<answer_id>`：將題目加入收藏或刪除收藏 `favorite_question`
 
 ### 練習
@@ -158,3 +158,10 @@
 * `/testee/exam/<exam_id>/settle`：結束練習 `testee_settle_exam`
 * `/testee/practice/<kind>(listening|reading)/create`：建立（聽力｜閱讀）練習 `testee_practice_create`
 * `/testee/answer_sheet/content/<answersheet_id>`：檢視答案卷內容 `view_answersheet_content`
+
+### 討論區
+＊ ˋ/testee/forumˋ：討論區 ˋforumˋ
+＊ ˋ/testee/forum_question_add/<question_id>/<answersheet_id>ˋ：於試題卷頁面新增討論 ˋforum_question_addˋ
+＊ ˋ/testee/forum_comment_add/<question_id>ˋ：於討論區頁面新增討論 ˋforum_comment_addˋ
+＊ ˋ/testee/answersheet_comment_delete/<forum_comment_id>/<answersheet_id>ˋ：於試題卷頁面刪除個人討論 ˋanswersheet_comment_deleteˋ
+＊ ˋ/testee/forum_comment_delete/<forum_comment_id>ˋ：於討論區頁面刪除個人討論 ˋforum_comment_deleteˋ
