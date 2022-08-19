@@ -239,8 +239,11 @@ Question (試題)
 *   favorite (ManyToManyField("User")) : 試題user最愛，一個試題可以被多個user加到最愛，每個user可以加多個試題到最愛
 *   faulted\_reason (CharField) : 試題被回報錯誤描述
 *   state (SmallIntegerField) : 試題狀態 (STATES\_CHOICES2)
-
+*   in_forum (BooleanField) : 試題是否已被討論/出現於討論區頁面
+*   best_reply (TextField) : 該討論之最佳解答（未完成
+*   replier (OneToOneField("User")) : 該討論之最佳解答之解答者（未完成
   
+
 
 question\_favorite
 ------------------
@@ -281,6 +284,20 @@ Grammar = (3, '閱讀／文法', ('Reading/Grammar'))
 Phrase = (4, '閱讀／名詞片語', ('Reading/Phrase'))
 
 ParagraphUnderstanding = (5, '閱讀／段落理解', ('Reading/paragraph'))
+
+  
+
+* * *
+
+  
+
+Forum (討論區)
+-----------
+
+*   f\_question (ForeignKey("Question")) : 討論之試題
+*   f\_content (TextField) :討論之留言內容
+*   f\_creator (ForeignKey("User")) :該討論之留言者
+*   data\_time (DateTimeField) :討論之留言時間
 
   
 
