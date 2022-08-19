@@ -160,8 +160,8 @@
 * `/testee/answer_sheet/content/<answersheet_id>`：檢視答案卷內容 `view_answersheet_content`
 
 ### 討論區
-* ˋ/testee/forumˋ：討論區 ˋforumˋ
-* ˋ/testee/forum_question_add/<question_id>/<answersheet_id>ˋ：於試題卷頁面新增討論 ˋforum_question_addˋ
-* ˋ/testee/forum_comment_add/<question_id>ˋ：於討論區頁面新增討論 ˋforum_comment_addˋ
-* ˋ/testee/answersheet_comment_delete/<forum_comment_id>/<answersheet_id>ˋ：於試題卷頁面刪除個人討論 ˋanswersheet_comment_deleteˋ
-* ˋ/testee/forum_comment_delete/<forum_comment_id>ˋ：於討論區頁面刪除個人討論 ˋforum_comment_deleteˋ
+* `/testee/forum`：討論區 `forum`
+* `/testee/forum_question_add/<question_id>/<answersheet_id>`：於試題卷頁面新增討論 `forum_question_add`
+* `/testee/forum_comment_add/<question_id>`：於討論區頁面新增討論 `forum_comment_add`
+* `/testee/answersheet_comment_delete/<forum_comment_id>/<answersheet_id>`：於試題卷頁面刪除個人討論 `answersheet_comment_delete`
+* `/testee/forum_comment_delete/<forum_comment_id>`：於討論區頁面刪除個人討論 `forum_comment_delete`
