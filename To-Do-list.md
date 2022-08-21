@@ -5,7 +5,10 @@
 1. 建立 testpaper 時可以用'難易度(difficulty)'篩選題目
 1. 0000~0059不能練習 Reading Practice & Listening Practice
 1. 檢測成績結算頁面
-
+1. cookie(記錄使用者設定)
+1. 頁面跳轉
+> 1. 完成練習後應跳出該次練習成績，而非模擬鑑測考成績
+> 1. 新增題目後的頁面應跳轉至可繼續新增題目，而非跳轉至題目列表
 
 ## In progress
 1. 新增題目及系統測試 --`TD`
