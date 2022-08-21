@@ -32,6 +32,9 @@
 1. student_id已存在重複輸入不會噴錯 --`PG`
 1. create_user reg_id有空白鍵等特殊字元會噴錯 --`PG`
 1. 成績考核toggle
+1. 將討論區留言板改成tinyMCE(HTML編輯器)
+1. 討論區最佳解答
+   > * 將最佳解答置頂於該題留言，並標註之 EX:新增獎杯icon標註該最佳解答 
 
 ## Completed
 2022/04/25
