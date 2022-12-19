@@ -2,6 +2,7 @@ https://hackmd.io/@c1fxjZ7TS4KLRIa0IklJUQ/HkG1DI_fs
 
 安裝專案
 git clone https://github.com/i-MaxYuan/ALCPT.git
+
 安裝 MySQL 8.0
 Step 1 — Installing MySQL
 sudo apt update
@@ -16,6 +17,7 @@ mysql -u root -p (using passwd 1qaz!QAZ)
 SET GLOBAL validate_password.policy=LOW; (lower the passwd sec_level)
 ALTER USER ‘root’@‘localhost’ IDENTIFIED WITH mysql_native_password BY ‘alcptalcpt’;
 exit
+
 3. 安裝 mysqlclient 所需的 library
 sudo apt install python3-dev build-essential
 sudo apt install libssl1.1
@@ -23,6 +25,7 @@ sudo apt install libssl1.1=1.1.1f-1ubuntu2
 sudo apt install libssl-dev
 sudo apt install libmysqlclient-dev
 pip install mysqlclient
+
 4. 建立 ALCPT 所需資料庫
 mysql -u root -p
 使用以下命令新增一個 DB
@@ -30,7 +33,7 @@ mysql -u root -p
 create database alcpt;
 在 terminal 中執行以下命令，將測試資料庫 restore
 
-mysql -u root -p alcpt < Dump20210315.sql
+mysql -u root -p alcpt < Dump20221218.sql  #
 
 安裝ALCPT所需LIB
 （1）pip install django-simple-captcha
