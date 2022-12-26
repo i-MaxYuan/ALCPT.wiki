@@ -45,6 +45,12 @@ python3 manage.py migrate
 使用 browser 確認 alcpt 已可正常執行後，使用 ctrl-c 中止 django server 執行。
 Done.
 
+安裝中翻英頁面
+安裝gettext
+
+sudo apt-get install gettext
+Django執行以下指令，生成.mo檔，即完成中英頁面設定
+./manage.py compilemessages
 
 https://hackmd.io/@c1fxjZ7TS4KLRIa0IklJUQ/HkG1DI_fs
 
