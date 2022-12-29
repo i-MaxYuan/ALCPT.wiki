@@ -55,7 +55,10 @@ Django執行以下指令，生成.mo檔，即完成中英頁面設定
 https://hackmd.io/@c1fxjZ7TS4KLRIa0IklJUQ/HkG1DI_fs
 
 
+Install Mysql workbench
+https://dev.to/gsudarshan/how-to-install-mysql-and-workbench-on-ubuntu-20-04-localhost-5828
 
-
+allow workbench to connect
+sudo snap connect mysql-workbench-community:password-manager-service :password-manager-service
 
 
