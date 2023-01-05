@@ -10,6 +10,6 @@
 4.copy your token and keep it in .txt file.
 
 5.Creating new branch, use command "git push --set-upstream origin <Your branch name>"
-user name:<your user name>
-password:<access token>
+user name: <your user name>
+password: <access token>
 
