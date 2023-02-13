@@ -1,5 +1,5 @@
 alcpt basic command
-
+https://hackmd.io/@c1fxjZ7TS4KLRIa0IklJUQ/B1KkQjDTo
 sql:
 1.login
 mysql -u root -p (password:alcptalcpt)
