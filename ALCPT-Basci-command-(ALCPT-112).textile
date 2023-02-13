@@ -10,8 +10,8 @@ mysqldump -u root -p alcpt > <Dumpfile_name.sql>
 4.basic command 
 (when logged in)
 use <db_name>  使用某DB
-drop <db_name> 刪除某DB
-create <db_name> 創建某DB
+drop database <db_name> 刪除某DB
+create databse <db_name> 創建某DB
 SHOW TABLES; 查看所有表
 
 git: https://www.edureka.co/blog/git-commands-with-example/
