@@ -1,4 +1,4 @@
-# alcpt basic command
+alcpt basic command
 
 sql:
 1.login
