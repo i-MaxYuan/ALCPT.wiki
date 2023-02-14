@@ -23,10 +23,10 @@ Usage: git config –global user.name “[name]”
 Usage: git config –global user.email “[email address]”  
     
 git fetch 抓取遠端git資料
-git checkout <branch_name> 跳至某分支
+git checkout "branch_name" 跳至某分支
 git pull 抓取該分支之資料
 git status 查詢概況
 git add . 加入所有資料至git追蹤
 git commit -m "<your commit message>" 提交新進度，包含進度信息
-git branch <your new branch_name> 建立新分支
-git push origin <your branch name> 上傳新版本到遠端git
+git branch "your new branch_name" 建立新分支
+git push origin "your branch name" 上傳新版本到遠端git
