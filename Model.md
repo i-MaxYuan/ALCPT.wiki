@@ -414,10 +414,20 @@ Report (問題回報)
 Reply (回覆)
 ----------
 
-source (ForeignKey("Report")) : 問題回報之回覆，每個回覆可以屬一個問題回報，每個問題回報可以被多個回覆
+* source (ForeignKey("Report")) : 問題回報之回覆，每個回覆可以屬一個問題回報，每個問題回報可以被多個回覆
 
-content (TextField) : 回覆內容
+* content (TextField) : 回覆內容
 
-created\_by (ForeignKey("User")) : 回覆者，每個回覆可以由一個使用者建立，每個使用者可以建立多個回覆
+* created\_by (ForeignKey("User")) : 回覆者，每個回覆可以由一個使用者建立，每個使用者可以建立多個回覆
 
-created\_time (DateTimeField) : 回覆時間
+* created\_time (DateTimeField) : 回覆時間
+
+
+* * *
+
+
+Word Library(單字庫)
+----------
+* word(TextField) : 英文單字
+* translations : 中文翻譯
+
