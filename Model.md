@@ -429,5 +429,6 @@ Reply (回覆)
 Word Library(單字庫)
 ----------
 * word(TextField) : 英文單字
-* translations : 中文翻譯
+
+* translations(TextField) : 中文翻譯
 
