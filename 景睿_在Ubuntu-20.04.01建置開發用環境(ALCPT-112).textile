@@ -32,7 +32,6 @@ pip install django-simple-captcha
 pip install django_plotly_dash
 pip install django_crontab
 pip install django-dbbackup
-pip install -e git+https://github.com/mjs7231/django-dbbackup.git#egg=django-dbbackup
 pip install pandas
 pip install xlrd
 pip install 'Jinja2<3'
