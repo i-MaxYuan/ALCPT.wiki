@@ -1,5 +1,6 @@
 1. 安裝專案
 git clone https://github.com/i-MaxYuan/ALCPT.git
+
 2. 建置 MySQL
 Step 1 — Installing MySQL
 sudo apt update
@@ -27,6 +28,7 @@ pip install mysqlclient
 
 4.安裝django 3.2
 pip install django==3.2
+
 安裝ALCPT所需library
 pip install django-simple-captcha
 pip install django_plotly_dash
@@ -36,10 +38,13 @@ pip install pandas
 pip install xlrd
 pip install 'Jinja2<3'
 pip install markupsafe==2.0.1
+
 4. 執行
 python3 manage.py makemigrations
 python3 manage.py migrate
+
 5.如無錯誤執行python3 manage.py runserver
+
 6.開啟瀏覽器進入127.0.0.1:8000
 使用 browser 確認 alcpt 已可正常執行後，使用 ctrl-c 中止 django server 執行。
 Done.
