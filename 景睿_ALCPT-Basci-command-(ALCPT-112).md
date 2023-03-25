@@ -1,5 +1,5 @@
 ### ALCPT BASCI COMMAND
-# sql:
+### sql:
 1.login
 ```
 mysql -u root -p (password:alcptalcpt)
@@ -22,7 +22,7 @@ create database [db_name] 創建某DB
 SHOW TABLES; 查看所有表
 ```
 
-git: https://www.edureka.co/blog/git-commands-with-example/
+### git: https://www.edureka.co/blog/git-commands-with-example/
 
 1.access token and branch 
 
