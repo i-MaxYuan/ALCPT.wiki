@@ -151,3 +151,24 @@
 * content：回覆的內容 `Text`
 * created_by：回覆的建立人 `FK(User)`
 * created_time：回覆的建立時間 `Datetime`
+
+## alcpt_onlinestatus(上線狀態)
+* user : 哪個使用者 `FK(User)`
+* online_status : 上線狀態 `Boolean`
+
+## alcpt_scorerecord(使用者測驗結果)
+* user : 哪個使用者 `FK(User)`
+* exam_type : 考試類型 `Int`
+* qualified_times : 合格次數 `Int`
+* unqualified_times : 不合格次數 `Int`
+
+## alcpt_examresult(模擬測驗結果)
+* exam : 哪個模擬測驗 `FK(Exam)`
+* range_times : 各間距人數 `List`
+* testee_num : 應測驗人數 `Int`
+* tested : 測驗人數 `Int`
+* not_tested_num : 未測驗人數 `Int`
+* testee_score : 各使用者測驗分數 `List`
+* testee_grade : 各使用者測驗級距(ABCF) `List`
+* qualified_num : 合格人數 `Int`
+* unqualified_num : 不合格人數 `Int`
