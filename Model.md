@@ -437,8 +437,8 @@ Word Library(單字庫)
 
 OnlineStatus(上線狀態)
 -----------
-*user(OneToOneField) : 一對一關連到User
-*online_status(BooleanField) : 上線狀態，上線-True、離線-False
+* user(OneToOneField) : 一對一關連到User
+* online_status(BooleanField) : 上線狀態，上線-True、離線-False
 
 
 * * *
@@ -446,24 +446,20 @@ OnlineStatus(上線狀態)
 
 ScoreRecord(記錄使用者測驗結果)
 -----------
-*user(ForeignKey) : 一對多(一個使用者多個紀錄)
-*exam_type(IntegerField) : 考試類別，1-模擬鑑測、3-聽力練習、4-閱讀練習
-*qualified_times(PositiveIntegerField) : 合格次數
-*unqualified_times(PositiveIntegerField) : 不合格次數
+* user(ForeignKey) : 一對多(一個使用者多個紀錄)
+* exam_type(IntegerField) : 考試類別，1-模擬鑑測、3-聽力練習、4-閱讀練習
+* qualified_times(PositiveIntegerField) : 合格次數
+* unqualified_times(PositiveIntegerField) : 不合格次數
 
 
-* * *
 ExamResult(記錄各模擬測驗結果)
 ----------
-*exam(OneToOneField) : 一對一關聯Exam
-*range_times(ListField) : 0-100分，每10分一個間距，各間距人數
-*testee_num(PositiveIntegerField) : 應測驗人數
-*tested(PositiveIntegerField) : 測驗人數
-*not_tested_num(PositiveIntegerField) : 未測驗人數
-*testee_score(ListField) : 各使用者測驗分數
-*testee_grade(ListField) : 各使用者測驗級距(ABCF)
-*qualified_num(PositiveIntegerField) : 合格人數
-*unqualified_num(PositiveIntegerField) : 不合格人數
-
-
-
+* exam(OneToOneField) : 一對一關聯Exam
+* range_times(ListField) : 0-100分，每10分一個間距，各間距人數
+* testee_num(PositiveIntegerField) : 應測驗人數
+* tested(PositiveIntegerField) : 測驗人數
+* not_tested_num(PositiveIntegerField) : 未測驗人數
+* testee_score(ListField) : 各使用者測驗分數
+* testee_grade(ListField) : 各使用者測驗級距(ABCF)
+* qualified_num(PositiveIntegerField) : 合格人數
+* unqualified_num(PositiveIntegerField) : 不合格人數
