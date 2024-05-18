@@ -452,6 +452,7 @@ ScoreRecord(記錄使用者測驗結果)
 * unqualified_times(PositiveIntegerField) : 不合格次數
 
 
+
 ExamResult(記錄各模擬測驗結果)
 ----------
 * exam(OneToOneField) : 一對一關聯Exam
